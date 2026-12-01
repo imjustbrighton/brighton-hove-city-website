@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:24:27Z",
+  "updated": "2026-12-01T02:03:50Z",
   "source": "https://brighton.co.uk/whats-on/",
   "events": [
     {
@@ -14,28 +14,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "august",
-      "title": "OPEN ECO 2026",
-      "start": "2026-10-05T00:00:00+01:00",
-      "end": "2026-11-01T23:59:59+00:00",
-      "venue": "Brighton Seafront Gallery",
-      "description": "&lt;p&gt;OPEN ECO brings together 20 artists selected through an international open call, each presenting a single photographic image responding to the question: how can photography make a difference to the [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-open-eco-2026.jpg",
-      "url": "https://brighton.co.uk/whats-on/august/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "open-eco-2026",
-      "title": "OPEN ECO 2026",
-      "start": "2026-10-05T00:00:00+01:00",
-      "end": "2026-11-01T23:59:59+00:00",
-      "venue": "Brighton Seafront Gallery",
-      "description": "&lt;p&gt;OPEN ECO brings together 20 artists selected through an international open call, each presenting a single photographic image responding to the question: how can photography make a difference to the [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-open-eco-2026.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/open-eco-2026/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "november",
       "title": "OPEN ECO 2026",
       "start": "2026-10-05T00:00:00+01:00",
@@ -47,443 +25,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "september",
-      "title": "OPEN ECO 2026",
-      "start": "2026-10-05T00:00:00+01:00",
-      "end": "2026-11-01T23:59:59+00:00",
-      "venue": "Brighton Seafront Gallery",
-      "description": "&lt;p&gt;OPEN ECO brings together 20 artists selected through an international open call, each presenting a single photographic image responding to the question: how can photography make a difference to the [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-open-eco-2026.jpg",
-      "url": "https://brighton.co.uk/whats-on/september/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "one-song-exhibition-kadir-karababa",
-      "title": "One Song Exhibition – Kadir Karababa",
-      "start": "2026-10-09T00:00:00+01:00",
-      "end": "2026-10-28T23:59:59+00:00",
-      "venue": "Fabrica",
-      "description": "&lt;p&gt;Kadir Karababa’s free One Song exhibition explores a single song through sound and visual art. Open daily from 9 to 28 October except Mondays.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/brighton-early-music-festival.webp",
-      "url": "https://brighton.co.uk/whats-on/events/one-song-exhibition-kadir-karababa/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "why-we-write-brighton-why-do-you-write",
-      "title": "Why We Write: Brighton, why do you write?",
-      "start": "2026-10-27T18:00:00+00:00",
-      "end": "2026-10-27T20:00:00+00:00",
-      "venue": "Friends Meeting House",
-      "description": "&lt;p&gt;Calling Sussex-based Writers! Join us in the main room in Brighton Friends Meeting House to explore what motivates you, connect with other writers, and hear from Dorothy Koomson, best-selling author [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/real-writers-circle-why-we-write-brighton-why-do-you-write.webp",
-      "url": "https://brighton.co.uk/whats-on/events/why-we-write-brighton-why-do-you-write/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "once-upon-a-trail",
-      "title": "Once Upon a Trail",
-      "start": "2026-10-28T17:00:00+00:00",
-      "end": "2026-10-28T20:00:00+00:00",
-      "venue": "The Colonnade Bar",
-      "description": "&lt;p&gt;Once Upon a Trail transforms selected Story Trail BookBenches for one night only. Starting and finishing at The Colonnade Bar, participants follow a city-centre route featuring trick or treat, theatre [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-once-upon-a-trail.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/once-upon-a-trail/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "free-comedy-night",
-      "title": "Free Comedy Night",
-      "start": "2026-10-28T20:00:00+00:00",
-      "end": "2026-10-28T22:00:00+00:00",
-      "venue": "Pink Moon",
-      "description": "&lt;p&gt;Free new-material stand-up comedy at Pink Moon on Ship Street.&lt;/p&gt;\\n",
+      "id": "august",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-11-21T00:00:00+00:00",
+      "end": "2027-01-10T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A winter exhibition at the Royal Pavilion, free with Pavilion admission.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/free-comedy-night/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "congregational",
-      "title": "Congregational",
-      "start": "2026-10-30T20:00:00+00:00",
-      "end": "2026-10-30T21:20:00+00:00",
-      "venue": "Brighton Dome &#8211; Corn Exchange",
-      "description": "&lt;p&gt;Congregational is an alternative choral mass for the nightclub from artist and vocalist Fatt Butcher. Part concert, communion and resurrection, the show brings together queer vocalists, DJing, piano and an [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-congregational.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/congregational/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "reggaeton-halloween-party",
-      "title": "Reggaeton Halloween Party",
-      "start": "2026-10-30T23:00:00+00:00",
-      "end": "2026-10-31T03:00:00+00:00",
-      "venue": "Dust",
-      "description": "&lt;p&gt;A Halloween club night at DUST with four hours of Reggaeton from artists including Bad Bunny, Daddy Yankee, Karol G and J Balvin.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/reggaeton-halloween-party/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "a-family-halloween-party",
-      "title": "A Family Halloween Party",
-      "start": "2026-10-31T13:00:00+00:00",
-      "end": "2026-10-31T15:00:00+00:00",
-      "venue": "Bison Beer",
-      "description": "&lt;p&gt;A family Halloween party with games, crafts, music, fancy dress and a few spooky surprises for kids and grown ups.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/a-family-halloween-party/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "halloween-at-the-lido",
-      "title": "Halloween at the Lido",
-      "start": "2026-10-31T19:00:00+00:00",
-      "end": "2026-10-31T23:30:00+00:00",
-      "venue": "Saltdean Lido",
-      "description": "&lt;p&gt;Get ready for a night of frightful fun as Saltdean Lido transforms for our biggest Halloween party yet! Dress to impress (or terrify!) and join us for an evening packed [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/halloween-at-the-lido/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "open-market-record-fair",
-      "title": "Open Market Record Fair",
-      "start": "2026-11-01T10:00:00+00:00",
-      "end": "2026-11-01T16:00:00+00:00",
-      "venue": "Outlook Live",
-      "description": "&lt;p&gt;Dig through thousands of vinyl records, CDs, and music collectables from the region\\'s top dealers!&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/open-market-record-fair/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "vintage-market-fair",
-      "title": "Vintage Market Fair",
-      "start": "2026-11-01T11:00:00+00:00",
-      "end": "2026-11-01T15:00:00+00:00",
-      "venue": "Saltdean Lido",
-      "description": "&lt;p&gt;Browse vintage clothing, accessories, homewares, vinyl records and curios from independent sellers.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/vintage-market-fair/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "status-flo-mens-mental-health-awareness-month",
-      "title": "STATUS FLO: Men’s Mental Health Awareness Month",
-      "start": "2026-11-02T20:00:00+00:00",
-      "end": "2026-11-02T20:00:00+00:00",
-      "venue": "Brighton Dome &#8211; Studio Theatre",
-      "description": "&lt;p&gt;AFLO. the poet is joined by Kareem Parkins-Brown and local artist Gray Taylor for a Men’s Mental Health Awareness Month special&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
-      "url": "https://brighton.co.uk/whats-on/events/status-flo-mens-mental-health-awareness-month/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "martial-arts-for-beginners",
-      "title": "Martial Arts for Beginners",
-      "start": "2026-11-03T07:45:00+00:00",
-      "end": "2026-11-03T08:45:00+00:00",
-      "venue": "Saltdean Lido",
-      "description": "&lt;p&gt;A relaxing and friendly Wudang Tai Chi class, suitable for beginners and all levels with no previous experience required.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/martial-arts-for-beginners/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "life-drawing",
-      "title": "Life Drawing",
-      "start": "2026-11-03T19:00:00+00:00",
-      "end": "2026-11-03T22:00:00+00:00",
-      "venue": "The Bee&#8217;s Mouth",
-      "description": "&lt;p&gt;A relaxed, self-led life drawing session at The Bee\\'s Mouth in Hove, open to beginners and experienced artists with basic materials provided.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/life-drawing/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "schol-ready-hair",
-      "title": "SCHOL READY HAIR",
-      "start": "2026-11-03T19:00:00+00:00",
-      "end": "2026-11-03T20:30:00+00:00",
-      "venue": "Signalman",
-      "description": "&lt;p&gt;A relaxed, social workshop for parents to learn simple, practical and quick hairstyles&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/schol-ready-hair/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "women-in-business-networking",
-      "title": "Women in Business Networking",
-      "start": "2026-11-04T12:00:00+00:00",
-      "end": "2026-11-04T14:15:00+00:00",
-      "venue": "Outlook Live",
-      "description": "&lt;p&gt;A friendly lunchtime networking event for women in business to make connections, share ideas and develop their businesses over lunch.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/women-in-business-networking/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "mind-in-brighton-and-hove-stress-toolkit-workshop",
-      "title": "Mind in Brighton and Hove Stress Toolkit Workshop",
-      "start": "2026-11-05T10:00:00+00:00",
-      "end": "2026-11-05T13:00:00+00:00",
-      "venue": "Community Base",
-      "description": "&lt;p&gt;An interactive and practical workshop which explores how stress works and its impact on you.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/mind-in-brighton-and-hove-stress-toolkit-workshop/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-old-police-cells-museum-guided-tour",
-      "title": "The Old Police Cells Museum Guided Tour",
-      "start": "2026-11-05T13:00:00+00:00",
-      "end": "2026-11-05T13:50:00+00:00",
-      "venue": "Brighton Town Hall",
-      "description": "&lt;p&gt;Step beneath Brighton Town Hall for a guided tour through the original Victorian police cells and 200 years of Sussex policing and crime history.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-old-police-cells-museum-guided-tour/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "unscripted-with-paul-f-taylor",
-      "title": "Unscripted with Paul F Taylor",
-      "start": "2026-11-05T20:00:00+00:00",
-      "end": "2026-11-05T21:00:00+00:00",
-      "venue": "Presuming Ed&#8217;s Coffee House",
-      "description": "&lt;p&gt;An entirely improvised comedy show from Brighton comedian Paul F Taylor.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/unscripted-with-paul-f-taylor/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "lots-of-hands-sundots",
-      "title": "Lots of Hands &amp; sundots",
-      "start": "2026-11-06T19:00:00+00:00",
-      "end": "2026-11-06T19:00:00+00:00",
-      "venue": "Dust",
-      "description": "&lt;p&gt;FORM Presents brings Lots of Hands and sundots to Dust for a live Brighton show.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/lots-of-hands-sundots/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "brighton-pub-crawl",
-      "title": "Brighton Pub Crawl",
-      "start": "2026-11-06T19:30:00+00:00",
-      "end": "2026-11-07T03:00:00+00:00",
-      "venue": "Outlook Live",
-      "description": "&lt;p&gt;A guided Brighton pub crawl taking in five bars and clubs, with free shots, drink deals, queue-jump entry and a photographer throughout the night.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/brighton-pub-crawl/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "art-explorers-art-classes-for-children-in-a-real-gallery",
-      "title": "Art Explorers: Art Classes for Children in a Real Gallery",
-      "start": "2026-11-07T08:30:00+00:00",
-      "end": "2026-11-07T09:45:00+00:00",
-      "venue": "Gallery 19a",
-      "description": "&lt;p&gt;Dive into creativity with a fun art classes for kids in a real gallery with a canvas to keep!&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/art-explorers-art-classes-for-children-in-a-real-gallery/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "vegfestuk-brighton-2026",
-      "title": "VegfestUK Brighton 2026",
-      "start": "2026-11-07T11:00:00+00:00",
-      "end": "2026-11-07T18:00:00+00:00",
-      "venue": "DoubleTree by Hilton Brighton Metropole",
-      "description": "&lt;p&gt;VegfestUK returns to Brighton with 120 stalls, talks, performances, speakers and a dedicated vegan food village.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/vegfestuk-brighton-2026/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "mark-thomas-40-in-stand-up-years",
-      "title": "Mark Thomas: 40 in Stand-Up Years",
-      "start": "2026-11-07T20:00:00+00:00",
-      "end": "2026-11-07T21:30:00+00:00",
-      "venue": "The Old Market",
-      "description": "&lt;p&gt;Mark Thomas marks 40 years at the microphone with a fast-moving mix of political comedy, personal mayhem, jokes and stories. The anniversary show looks back over a career spent turning [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/mark-thomas-40-in-stand-up-years/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-spirit-of-acid-jazz",
-      "title": "The Spirit of Acid Jazz!",
-      "start": "2026-11-07T22:30:00+00:00",
-      "end": "2026-11-08T02:00:00+00:00",
-      "venue": "Alphabet Brighton",
-      "description": "&lt;p&gt;A late-night dance party at ALPHABET celebrating 90s acid jazz.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-spirit-of-acid-jazz/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-men-they-couldnt-hang",
-      "title": "The Men They Couldn’t Hang",
-      "start": "2026-11-08T19:30:00+00:00",
-      "end": "2026-11-08T19:30:00+00:00",
-      "venue": "Komedia",
-      "description": "&lt;p&gt;Formed in 1984, The Men They Couldn’t Hang combine folk roots, punk energy and politically charged storytelling. Their Brighton date brings the band’s high-octane live show to the Komedia Basement.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-men-they-couldnt-hang/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "dinosaurs-and-daydreams-exhibition-by-billy-murphy",
-      "title": "Dinosaurs and Daydreams Exhibition by Billy Murphy",
-      "start": "2026-11-10T11:00:00+00:00",
-      "end": "2026-11-10T17:00:00+00:00",
-      "venue": "Outlook Live",
-      "description": "&lt;p&gt;A playful Billy Murphy exhibition at Gallery40 exploring childhood nostalgia and adulthood through 80+ works and a full-scale 90s kid\\'s bedroom.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/dinosaurs-and-daydreams-exhibition-by-billy-murphy/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-classics-book-club-redefining-the-genre",
-      "title": "The Classics Book Club: Redefining The Genre",
-      "start": "2026-11-10T18:30:00+00:00",
-      "end": "2026-11-10T20:30:00+00:00",
-      "venue": "Outlook Live",
-      "description": "&lt;p&gt;A monthly book club at Afrori Books exploring and celebrating classic fiction by Black authors in a relaxed, inclusive discussion.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-classics-book-club-redefining-the-genre/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-march-violets-dj-simon-price",
-      "title": "The March Violets + DJ Simon Price",
-      "start": "2026-11-11T19:30:00+00:00",
-      "end": "2026-11-11T19:30:00+00:00",
-      "venue": "Komedia",
-      "description": "&lt;p&gt;The March Violets play Komedia Studio with special guest DJ Simon Price.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-march-violets-dj-simon-price/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-big-debate-are-brighton-businesses-resilient-enough",
-      "title": "The Big Debate: Are Brighton businesses resilient enough?",
-      "start": "2026-11-12T17:00:00+00:00",
-      "end": "2026-11-12T19:30:00+00:00",
-      "venue": "PLATF9RM &#8211; Hove",
-      "description": "&lt;p&gt;Bringing local business leaders together to discuss resilience, leadership, strategy, risk and how Brighton businesses can adapt to uncertainty.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-big-debate-are-brighton-businesses-resilient-enough/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "love-indies-autumn-show-and-tell-2026",
-      "title": "Love Indies Autumn Show and Tell 2026",
-      "start": "2026-11-13T13:00:00+00:00",
-      "end": "2026-11-13T16:00:00+00:00",
-      "venue": "Outlook Live",
-      "description": "&lt;p&gt;A low-pressure showcase for local game developers to playtest work, get feedback and chat with other people in the games industry.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/love-indies-autumn-show-and-tell-2026/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-entitled-sons",
-      "title": "The Entitled Sons",
-      "start": "2026-11-13T19:00:00+00:00",
-      "end": "2026-11-13T22:00:00+00:00",
-      "venue": "Patterns",
-      "description": "&lt;p&gt;Alt-rock five-piece The Entitled Sons bring their winter UK tour to Patterns in Brighton.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-entitled-sons/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "chris-ramsey-here-man",
-      "title": "Chris Ramsey: Here, Man!",
-      "start": "2026-11-13T19:30:00+00:00",
-      "end": "2026-11-13T19:30:00+00:00",
-      "venue": "Brighton Dome &#8211; Concert Hall",
-      "description": "&lt;p&gt;Chris Ramsey brings his trademark stand-up to Brighton Dome with Here, Man!, following a sold-out spring tour.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/chris-ramsey-here-man/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "elder-emo-day-party-in-brighton",
-      "title": "Elder Emo Day Party in Brighton!",
-      "start": "2026-11-14T16:00:00+00:00",
-      "end": "2026-11-14T20:00:00+00:00",
-      "venue": "Quarters",
-      "description": "&lt;p&gt;A daytime emo and pop-punk party at Quarters packed with nostalgic anthems, scream-alongs and alternative favourites.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/elder-emo-day-party-in-brighton/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "on-your-bike-baffo",
-      "title": "On Your Bike Baffo!",
-      "start": "2026-11-15T11:30:00+00:00",
-      "end": "2026-11-15T12:15:00+00:00",
-      "venue": "The Old Market",
-      "description": "&lt;p&gt;On Your Bike Baffo! follows an optimistic clown determined to complete a very important cycling challenge, only to be distracted by curious discoveries and comic mishaps. With clowning, slapstick, live [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-on-your-bike-baffo.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/on-your-bike-baffo/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "oh-my-god-its-the-church-the-original-sinners-tour",
-      "title": "Oh My God! It&#8217;s The Church &#8211; The Original Sinners Tour",
-      "start": "2026-11-18T19:30:00+00:00",
-      "end": "2026-11-18T23:00:00+00:00",
-      "venue": "Concorde 2",
-      "description": "&lt;p&gt;Oh My God! It\\'s The Church bring The Original Sinners Tour to Brighton with their theatrical collision of gospel, funk, soul and rock\\'n\\'roll. Fronted by The Rt Rev Michael Alabama [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-oh-my-god-its-the-church-original-sinners-tour.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/oh-my-god-its-the-church-the-original-sinners-tour/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "robert-white-that-gay-autistic-keyboard-tanktop-comedy-guy",
-      "title": "Robert White: ‘THAT’ Gay Autistic Keyboard Tanktop Comedy Guy!",
-      "start": "2026-11-18T20:00:00+00:00",
-      "end": "2026-11-18T20:00:00+00:00",
-      "venue": "Komedia",
-      "description": "&lt;p&gt;Robert White returns with a new show combining keyboard songs, stories, stand-up, improvisation, interaction and props. The unreserved seated performance takes place in the Komedia Basement and includes adult themes.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/robert-white-that-gay-autistic-keyboard-tanktop-comedy-guy/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "niall-mcnamee-limited-edition-tour",
-      "title": "Niall McNamee &#8211; Limited Edition Tour",
-      "start": "2026-11-19T20:00:00+00:00",
-      "end": "2026-11-19T23:00:00+00:00",
-      "venue": "Outlook Live",
-      "description": "&lt;p&gt;Irish singer-songwriter and actor Niall McNamee returns to The Prince Albert as part of his Limited Edition Tour.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/niall-mcnamee-limited-edition-tour/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "house-of-spank-rituals-of-the-occult",
-      "title": "House of Spank: Rituals of the Occult",
-      "start": "2026-11-20T21:00:00+00:00",
-      "end": "2026-11-21T02:30:00+00:00",
-      "venue": "Revenge",
-      "description": "&lt;p&gt;House of Spank returns for an adults-only night of DJs, performance, fetish fashion and occult-inspired theatrics.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/house-of-spank-rituals-of-the-occult/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "sweat-queer-hyperpop-party-presents-gupi",
-      "title": "Sweat: Queer Hyperpop Party Presents GUPI",
-      "start": "2026-11-20T23:00:00+00:00",
-      "end": "2026-11-21T03:00:00+00:00",
-      "venue": "Komedia",
-      "description": "&lt;p&gt;An extra special SWEAT, headlined by none other than the iconic GUPI &lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/sweat-queer-hyperpop-party-presents-gupi/",
+      "url": "https://brighton.co.uk/whats-on/august/",
       "source": "Brighton.co.uk"
     },
     {
@@ -493,7 +42,7 @@
       "end": "2027-01-10T23:59:59+00:00",
       "venue": "Royal Pavilion &#038; Garden",
       "description": "&lt;p&gt;A winter exhibition at the Royal Pavilion, free with Pavilion admission.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/december/",
       "source": "Brighton.co.uk"
     },
@@ -515,8 +64,19 @@
       "end": "2027-01-10T23:59:59+00:00",
       "venue": "Royal Pavilion &#038; Garden",
       "description": "&lt;p&gt;A winter exhibition at the Royal Pavilion, free with Pavilion admission.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/january/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "september",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-11-21T00:00:00+00:00",
+      "end": "2027-01-10T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A winter exhibition at the Royal Pavilion, free with Pavilion admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/september/",
       "source": "Brighton.co.uk"
     },
     {
@@ -531,83 +91,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-11-21",
-      "title": "Grand Winter Makers Fair",
-      "start": "2026-11-21T10:30:00+00:00",
-      "end": "2026-11-21T17:00:00+00:00",
-      "venue": "The British Engineerium",
-      "description": "&lt;p&gt;Shop 120 independent artists, makers &amp; local food and drink producers at a huge winter weekend at the British Engineerium. Join us at the Grand Winter Makers &amp; Art Fair [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/paperdaisy.jpg",
-      "url": "https://brighton.co.uk/whats-on/grand-winter-makers-fair/2026-11-21/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "an-afternoon-of-indie-over-30s-only",
-      "title": "An Afternoon of Indie (Over 30s Only)",
-      "start": "2026-11-21T15:00:00+00:00",
-      "end": "2026-11-21T19:00:00+00:00",
-      "venue": "Dust",
-      "description": "&lt;p&gt;A daytime indie party at DUST for over 30s, with Feeling Gloomy and Old School Indie DJs playing classics from across the decades.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/an-afternoon-of-indie-over-30s-only/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-christmas-orchestra",
-      "title": "The Christmas Orchestra",
-      "start": "2026-11-21T18:00:00+00:00",
-      "end": "2026-11-21T19:15:00+00:00",
-      "venue": "All Saints Hove",
-      "description": "&lt;p&gt;A 16-piece chamber orchestra brings festive film music, traditional carols and Christmas classics&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-christmas-orchestra/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-22",
-      "title": "Grand Winter Makers Fair",
-      "start": "2026-11-22T10:30:00+00:00",
-      "end": "2026-11-22T17:00:00+00:00",
-      "venue": "The British Engineerium",
-      "description": "&lt;p&gt;Shop 120 independent artists, makers &amp; local food and drink producers at a huge winter weekend at the British Engineerium. Join us at the Grand Winter Makers &amp; Art Fair [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/paperdaisy.jpg",
-      "url": "https://brighton.co.uk/whats-on/grand-winter-makers-fair/2026-11-22/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "christmas-art-gift-market",
-      "title": "Christmas Art &amp; Gift Market",
-      "start": "2026-11-22T11:00:00+00:00",
-      "end": "2026-11-22T15:00:00+00:00",
-      "venue": "St George&#8217;s Church",
-      "description": "&lt;p&gt;Taking over St George’s Church the KTAA\\'s Christmas Art &amp; Gift Market&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/christmas-art-gift-market/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-art-yard-sale-winter-edition",
-      "title": "The Art Yard Sale Winter Edition",
-      "start": "2026-11-22T11:00:00+00:00",
-      "end": "2026-11-22T16:00:00+00:00",
-      "venue": "Outlook Live",
-      "description": "&lt;p&gt;The Art Yard Sale takes over the Brighton Open Market to celebrate 100 years of one of the city\\'s most iconic creative spaces.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-art-yard-sale-winter-edition/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-alternative-comedy-jam",
-      "title": "The Alternative Comedy Jam",
-      "start": "2026-11-23T20:00:00+00:00",
-      "end": "2026-11-23T22:00:00+00:00",
-      "venue": "Outlook Live",
-      "description": "&lt;p&gt;An offbeat comedy night mixing character comedy, music, poetry, drag, clowning and plenty of jam.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-alternative-comedy-jam/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "were-going-on-a-mouse-hunt",
       "title": "We&#8217;re Going on a Mouse Hunt",
       "start": "2026-11-24T00:00:00+00:00",
@@ -619,171 +102,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "bipc-start-up-day-2026",
-      "title": "BIPC Start-up Day 2026",
-      "start": "2026-11-24T10:00:00+00:00",
-      "end": "2026-11-24T14:30:00+00:00",
-      "venue": "Jubilee Library",
-      "description": "&lt;p&gt;Learn how the BIPC can help businesses and join the start-up workshops, and network.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/bipc-start-up-day-2026/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-24",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-11-24T10:00:00+00:00",
-      "end": "2026-11-24T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-11-24/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "paranormal-activity",
-      "title": "Paranormal Activity",
-      "start": "2026-11-24T19:30:00+00:00",
-      "end": "2026-11-24T21:50:00+00:00",
-      "venue": "Theatre Royal Brighton",
-      "description": "&lt;p&gt;Inspired by the hit horror film series, Paranormal Activity brings a brand-new supernatural story to the stage.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/paranormal-activity/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-25",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-11-25T10:00:00+00:00",
-      "end": "2026-11-25T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-11-25/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-26",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-11-26T10:00:00+00:00",
-      "end": "2026-11-26T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-11-26/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-story-trail-farewell-weekend",
-      "title": "The Story Trail Farewell Weekend",
-      "start": "2026-11-27T00:00:00+00:00",
-      "end": "2026-11-29T23:59:59+00:00",
-      "venue": "The Wing at the Brighton Centre",
-      "description": "&lt;p&gt;The Story Trail Farewell Weekend brings the trail\\'s large and small sculptures together in one room for a final public viewing at The Wing at Brighton Centre. Visitors can take [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-story-trail-farewell-weekend.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/the-story-trail-farewell-weekend/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-27",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-11-27T10:00:00+00:00",
-      "end": "2026-11-27T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-11-27/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "artists-open-houses-winter-festival",
-      "title": "Artists Open Houses Winter Festival",
-      "start": "2026-11-28T00:00:00+00:00",
-      "end": "2026-11-29T23:59:59+00:00",
-      "venue": "Various locations across Brighton &#038; Hove",
-      "description": "&lt;p&gt;Artists\\' homes and studios open their doors across Brighton &amp; Hove over three winter weekends.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/artists-open-houses-winter-festival/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-28",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-11-28T10:00:00+00:00",
-      "end": "2026-11-28T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-11-28/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "fabrica-winter-art-fair",
-      "title": "Fabrica Winter Art Fair",
-      "start": "2026-11-28T11:00:00+00:00",
-      "end": "2026-11-28T19:00:00+00:00",
-      "venue": "Fabrica",
-      "description": "&lt;p&gt;A free winter art fair at Fabrica marking the gallery\\'s 30th year.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/fabrica-winter-art-fair/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-28",
-      "title": "The Fairy Tale Fair, Christmas Market",
-      "start": "2026-11-28T11:00:00+00:00",
-      "end": "2026-11-28T16:00:00+00:00",
-      "venue": "St. Augustine&#8217;s Arts &#038; Events Centre",
-      "description": "&lt;p&gt;The Fairy Tale Fair returns to Brighton for the first time in 7 years on Saturday 28th and Sunday 29th November at the beautiful St Augustine\\'s Arts Centre (Stanford Avenue, [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-the-fairy-tale-fair-christmas-market.jpg",
-      "url": "https://brighton.co.uk/whats-on/the-fairy-tale-fair-christmas-market/2026-11-28/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-29",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-11-29T10:00:00+00:00",
-      "end": "2026-11-29T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-11-29/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-29",
-      "title": "The Fairy Tale Fair, Christmas Market",
-      "start": "2026-11-29T11:00:00+00:00",
-      "end": "2026-11-29T16:00:00+00:00",
-      "venue": "St. Augustine&#8217;s Arts &#038; Events Centre",
-      "description": "&lt;p&gt;The Fairy Tale Fair returns to Brighton for the first time in 7 years on Saturday 28th and Sunday 29th November at the beautiful St Augustine\\'s Arts Centre (Stanford Avenue, [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-the-fairy-tale-fair-christmas-market.jpg",
-      "url": "https://brighton.co.uk/whats-on/the-fairy-tale-fair-christmas-market/2026-11-29/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "sankta-lucia-in-brighton",
-      "title": "Sankta Lucia in Brighton",
-      "start": "2026-11-29T16:30:00+00:00",
-      "end": "2026-11-29T17:30:00+00:00",
-      "venue": "St Bartholomew&#8217;s Church",
-      "description": "&lt;p&gt;A candlelit Swedish Sankta Lucia procession at St Bartholomew\\'s Church.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/sankta-lucia-in-brighton/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-11-30",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-11-30T10:00:00+00:00",
-      "end": "2026-11-30T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-11-30/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "the-story-trail-auction",
       "title": "The Story Trail Auction",
       "start": "2026-11-30T18:00:00+00:00",
@@ -792,17 +110,6 @@
       "description": "&lt;p&gt;After The Story Trail, the 30 large BookBench sculptures will be auctioned to find their permanent homes and raise money for Amaze, the Sussex charity supporting families with disabled children [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/event-story-trail-auction.jpg",
       "url": "https://brighton.co.uk/whats-on/events/the-story-trail-auction/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-01",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-01T10:00:00+00:00",
-      "end": "2026-12-01T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-01/",
       "source": "Brighton.co.uk"
     },
     {
@@ -828,14 +135,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-02",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-02T10:00:00+00:00",
-      "end": "2026-12-02T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-02/",
+      "id": "santa-bus",
+      "title": "Santa Bus",
+      "start": "2026-12-01T17:00:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Brighton &amp; Hove Buses\\' Santa Bus visits a different neighbourhood each evening, raising money for local charities.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/santa-bus/",
       "source": "Brighton.co.uk"
     },
     {
@@ -861,36 +168,58 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-03",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-03T10:00:00+00:00",
-      "end": "2026-12-03T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-03/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "komedia-christmas-party",
-      "title": "Komedia Christmas Party",
-      "start": "2026-12-03T18:30:00+00:00",
-      "end": "2026-12-03T18:30:00+00:00",
-      "venue": "Komedia",
-      "description": "&lt;p&gt;Join in the Christmas fun with Komedia’s month-long run of festive parties featuring a three-course Christmas dinner, award-winning comedy show, and dancing until late – all under one roof. &quot;I [&hellip;]&lt;/p&gt;\\n",
+      "id": "the-dark-origins-of-christmas-demons-witches-twelfth-night",
+      "title": "The Dark Origins of Christmas: Demons, Witches &amp; Twelfth Night",
+      "start": "2026-12-02T19:00:00+00:00",
+      "end": "2026-12-02T21:30:00+00:00",
+      "venue": "Brighthelm Centre",
+      "description": "&lt;p&gt;A Seed Talks evening on the darker folklore behind Christmas, from demons and witches to Twelfth Night.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/komedia-christmas-party/",
+      "url": "https://brighton.co.uk/whats-on/events/the-dark-origins-of-christmas-demons-witches-twelfth-night/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "make-your-own-body-butter-workshop",
-      "title": "Make your own body butter workshop",
+      "id": "a-very-merry-seven-dials",
+      "title": "A Very Merry Seven Dials",
+      "start": "2026-12-03T16:00:00+00:00",
+      "end": "2026-12-03T20:00:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;A festive community evening supporting the independent shops and businesses of Seven Dials.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/a-very-merry-seven-dials/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "christmas-shopping-and-social-event",
+      "title": "Christmas Shopping and Social Event",
+      "start": "2026-12-03T18:00:00+00:00",
+      "end": "2026-12-03T21:00:00+00:00",
+      "venue": "Larks Deli",
+      "description": "&lt;p&gt;A Christmas shopping social on Preston Road with mulled wine and carol singers.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/christmas-shopping-and-social-event/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "the-flour-pot-fiveways-christmas-market",
+      "title": "The Flour Pot Fiveways Christmas Market",
+      "start": "2026-12-03T18:00:00+00:00",
+      "end": "2026-12-03T22:00:00+00:00",
+      "venue": "The Flour Pot Bakery &#8211; Fiveways",
+      "description": "&lt;p&gt;The Flour Pot Bakery Christmas Market at Fiveways, with over 20 local traders, festive cocktails and hot food.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/the-flour-pot-fiveways-christmas-market/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "free-salsa-and-bachata-night",
+      "title": "Free Salsa and Bachata Night",
       "start": "2026-12-03T19:00:00+00:00",
-      "end": "2026-12-03T20:30:00+00:00",
-      "venue": "Saltdean Lido",
-      "description": "&lt;p&gt;A hands-on herbal body butter workshop at Saltdean Lido.&lt;/p&gt;\\n",
+      "end": "2026-12-04T00:00:00+00:00",
+      "venue": "Revolution Brighton",
+      "description": "&lt;p&gt;Free salsa and bachata workshops followed by a party at Revolution on West Street.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/make-your-own-body-butter-workshop/",
+      "url": "https://brighton.co.uk/whats-on/events/free-salsa-and-bachata-night/",
       "source": "Brighton.co.uk"
     },
     {
@@ -905,17 +234,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-04",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-04T10:00:00+00:00",
-      "end": "2026-12-04T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-04/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "1",
       "title": "Brighton Wine Festival",
       "start": "2026-12-04T12:00:00+00:00",
@@ -924,6 +242,17 @@
       "description": "&lt;p&gt;Held at the iconic Brighton Dome, this exciting tasting event brings together hundreds of wines from across the globe, all available to sample in a relaxed and welcoming festival atmosphere. [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/brighton-wine-festival/2026-12-04/1/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "one-garden-winter-festival",
+      "title": "One Garden Winter Festival",
+      "start": "2026-12-04T12:00:00+00:00",
+      "end": "2026-12-04T19:00:00+00:00",
+      "venue": "One Garden Brighton",
+      "description": "&lt;p&gt;Two free festive weekends of makers, food, music and seasonal activities at One Garden Brighton.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/one-garden-winter-festival/",
       "source": "Brighton.co.uk"
     },
     {
@@ -971,17 +300,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-06",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-06T10:00:00+00:00",
-      "end": "2026-12-06T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-06/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "family-carols-at-st-peters",
       "title": "Family Carols at St Peter&#8217;s",
       "start": "2026-12-06T10:30:00+00:00",
@@ -1004,14 +322,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-07",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-07T10:00:00+00:00",
-      "end": "2026-12-07T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-07/",
+      "id": "italian-christmas-market",
+      "title": "Italian Christmas Market",
+      "start": "2026-12-06T11:00:00+00:00",
+      "end": "2026-12-06T18:00:00+00:00",
+      "venue": "Jubilee Square",
+      "description": "&lt;p&gt;Natale a Brighton: an Italian Christmas market with food, music and family entertainment in Jubilee Square.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/italian-christmas-market/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1026,17 +344,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-08",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-08T10:00:00+00:00",
-      "end": "2026-12-08T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-08/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "kitsch-christmas-jumper-workshop",
       "title": "Kitsch Christmas Jumper Workshop",
       "start": "2026-12-08T18:30:00+00:00",
@@ -1048,14 +355,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-09",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-09T10:00:00+00:00",
-      "end": "2026-12-09T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-09/",
+      "id": "scummy-mummies-christmas-show",
+      "title": "Scummy Mummies: Christmas Show",
+      "start": "2026-12-08T19:00:00+00:00",
+      "end": "2026-12-08T21:00:00+00:00",
+      "venue": "Komedia",
+      "description": "&lt;p&gt;The Scummy Mummies bring their Christmas comedy show to Komedia.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/scummy-mummies-christmas-show/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1070,25 +377,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-10",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-10T10:00:00+00:00",
-      "end": "2026-12-10T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-10/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-11",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-11T10:00:00+00:00",
-      "end": "2026-12-11T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-11/",
+      "id": "the-flour-pot-first-avenue-christmas-market",
+      "title": "The Flour Pot First Avenue Christmas Market",
+      "start": "2026-12-10T18:00:00+00:00",
+      "end": "2026-12-10T22:00:00+00:00",
+      "venue": "The Flour Pot Bakery &#8211; First Avenue",
+      "description": "&lt;p&gt;The Flour Pot Bakery Christmas Market at First Avenue, Hove, with local traders, festive cocktails and hot food.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/the-flour-pot-first-avenue-christmas-market/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1125,17 +421,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-12",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-12T10:00:00+00:00",
-      "end": "2026-12-12T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-12/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "victorian-christmas-family-workshop",
       "title": "Victorian Christmas Family Workshop",
       "start": "2026-12-12T10:30:00+00:00",
@@ -1158,25 +443,25 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "crafty-christmas-fabulous-festive-shadow-lanterns",
-      "title": "Crafty Christmas: Fabulous Festive Shadow Lanterns",
+      "id": "seaside-siblinghood-holistic-craft-fair-winter-solstice",
+      "title": "Seaside Siblinghood Holistic Craft Fair: Winter Solstice",
       "start": "2026-12-12T11:00:00+00:00",
-      "end": "2026-12-12T12:00:00+00:00",
-      "venue": "Brighton Dome &#8211; Anita&#8217;s Room",
-      "description": "&lt;p&gt;A relaxed Christmas craft workshop where children and their grown ups make festive shadow lanterns&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/crafty-christmas-fabulous-festive-shadow-lanterns/",
+      "end": "2026-12-12T17:00:00+00:00",
+      "venue": "Brighton Unitarian Church",
+      "description": "&lt;p&gt;A free winter solstice holistic craft fair at Brighton Unitarian Church.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/seaside-siblinghood-holistic-craft-fair-winter-solstice/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-13",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-13T10:00:00+00:00",
-      "end": "2026-12-13T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-13/",
+      "id": "brighton-ska-trains-xmas-bash-with-jerry-dammers",
+      "title": "Brighton Ska Train&#8217;s Xmas Bash with Jerry Dammers",
+      "start": "2026-12-12T19:00:00+00:00",
+      "end": "2026-12-13T00:00:00+00:00",
+      "venue": "The Volks Nightclub",
+      "description": "&lt;p&gt;Brighton Ska Train\\'s Christmas party at the Volks with The Specials\\' Jerry Dammers.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/brighton-ska-trains-xmas-bash-with-jerry-dammers/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1202,14 +487,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-14",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-14T10:00:00+00:00",
-      "end": "2026-12-14T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-14/",
+      "id": "santas-grotto-at-shelter-hall",
+      "title": "Santa&#8217;s Grotto at Shelter Hall",
+      "start": "2026-12-13T12:00:00+00:00",
+      "end": "2026-12-13T18:00:00+00:00",
+      "venue": "Shelter Hall",
+      "description": "&lt;p&gt;Santa\\'s grotto at Shelter Hall on the seafront on two December Sundays.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/santas-grotto-at-shelter-hall/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1224,6 +509,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "christmas-crafts-build-and-decorate-your-own-gingerbread-house",
+      "title": "Christmas Crafts: Build and Decorate Your Own Gingerbread House",
+      "start": "2026-12-14T17:00:00+00:00",
+      "end": "2026-12-14T22:00:00+00:00",
+      "venue": "Fountain Head Brighton",
+      "description": "&lt;p&gt;Build and decorate your own gingerbread house at the Fountain Head on North Road.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/christmas-crafts-build-and-decorate-your-own-gingerbread-house/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "comedy-at-christmas-the-best-of-edinburgh-fringe",
       "title": "Comedy at Christmas: The Best of Edinburgh Fringe",
       "start": "2026-12-14T19:30:00+00:00",
@@ -1232,17 +528,6 @@
       "description": "&lt;p&gt;Fringe favourites in a Christmas comedy night at Komedia.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/events/comedy-at-christmas-the-best-of-edinburgh-fringe/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-15",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-15T10:00:00+00:00",
-      "end": "2026-12-15T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-15/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1268,14 +553,25 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-16",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-16T10:00:00+00:00",
-      "end": "2026-12-16T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-16/",
+      "id": "the-brighton-gals-christmas-party",
+      "title": "The Brighton Gals Christmas Party",
+      "start": "2026-12-15T19:00:00+00:00",
+      "end": "2026-12-15T22:00:00+00:00",
+      "venue": "The Cow",
+      "description": "&lt;p&gt;Christmas music bingo and a festive get-together with The Brighton Gals at The Cow.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/the-brighton-gals-christmas-party/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "abba-re-bjorn-at-christmas",
+      "title": "ABBA Re-Bjorn at Christmas",
+      "start": "2026-12-16T18:00:00+00:00",
+      "end": "2026-12-16T18:00:00+00:00",
+      "venue": "Komedia",
+      "description": "&lt;p&gt;ABBA tribute band ABBA Re-Bjorn play a Christmas show at Komedia.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/abba-re-bjorn-at-christmas/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1287,28 +583,6 @@
       "description": "&lt;p&gt;An evening of Christmas carols in the Royal Pavilion\\'s Music Room.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/events/royal-pavilion-carol-concert/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-17",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-17T10:00:00+00:00",
-      "end": "2026-12-17T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-17/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-18",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-18T10:00:00+00:00",
-      "end": "2026-12-18T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-18/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1334,6 +608,28 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "brighton-xmas-hoedown",
+      "title": "Brighton Xmas Hoedown",
+      "start": "2026-12-18T19:30:00+00:00",
+      "end": "2026-12-18T23:00:00+00:00",
+      "venue": "Brighton Racecourse",
+      "description": "&lt;p&gt;Brighton Xmas Hoedown returns to Brighton Racecourse for a Christmas country night with live country music, just-for-fun line dancing and a Western-themed party atmosphere. The event features a live country [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/brighton-xmas-hoedown/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "no-scrubs-90s-00s-rb-xmas-party",
+      "title": "No Scrubs: 90s &amp; 00s R&amp;B Xmas Party",
+      "start": "2026-12-18T23:00:00+00:00",
+      "end": "2026-12-19T03:00:00+00:00",
+      "venue": "Dust",
+      "description": "&lt;p&gt;A 90s and 00s R&amp;B Christmas party at Dust on East Street.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/no-scrubs-90s-00s-rb-xmas-party/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "father-christmas-at-preston-manor",
       "title": "Father Christmas at Preston Manor",
       "start": "2026-12-19T10:00:00+00:00",
@@ -1342,17 +638,6 @@
       "description": "&lt;p&gt;A traditional Father Christmas visit at Preston Manor.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/events/father-christmas-at-preston-manor/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-19",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-19T10:00:00+00:00",
-      "end": "2026-12-19T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-19/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1367,6 +652,28 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "penguin-by-longnose-puppets",
+      "title": "Penguin by Longnose Puppets",
+      "start": "2026-12-19T11:00:00+00:00",
+      "end": "2026-12-19T12:00:00+00:00",
+      "venue": "Komedia",
+      "description": "&lt;p&gt;A puppet show for ages 2 to 8 at Komedia over Christmas week.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/penguin-by-longnose-puppets/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "canvas-cuts-christmas-party",
+      "title": "Canvas Cuts Christmas Party",
+      "start": "2026-12-19T22:00:00+00:00",
+      "end": "2026-12-20T07:00:00+00:00",
+      "venue": "The Volks Nightclub",
+      "description": "&lt;p&gt;Canvas Cuts Christmas party at the Volks with Aries, Upgrade, Blank Canvas and Char.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/canvas-cuts-christmas-party/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "house-united",
       "title": "House United",
       "start": "2026-12-19T22:00:00+00:00",
@@ -1375,17 +682,6 @@
       "description": "&lt;p&gt;Three house crews and eight DJs at WaterBear.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/house-united/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-20",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-20T10:00:00+00:00",
-      "end": "2026-12-20T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-20/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1411,11 +707,22 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "carols-by-candlelight-at-st-peters",
+      "title": "Carols by Candlelight at St Peter&#8217;s",
+      "start": "2026-12-20T17:00:00+00:00",
+      "end": "2026-12-20T18:00:00+00:00",
+      "venue": "St Peter&#8217;s Church",
+      "description": "&lt;p&gt;Carols by candlelight at St Peter\\'s Church at 5pm and 7pm.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/carols-by-candlelight-at-st-peters/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "burning-the-clocks",
       "title": "Burning the Clocks &#8211; Cancelled",
       "start": "2026-12-21T00:00:00+00:00",
       "end": "2026-12-21T00:00:00+00:00",
-      "venue": "Outlook Live",
+      "venue": "Burning the Clocks – Cancelled",
       "description": "&lt;p&gt;*Burning the Clocks is cancelled for 2026 because rising costs and insufficient funding mean organiser Same Sky cannot stage the full event. There will be no lantern parade, beach bonfire [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/burning-the-clocks/",
@@ -1433,25 +740,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-21",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-21T10:00:00+00:00",
-      "end": "2026-12-21T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-21/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-22",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-22T10:00:00+00:00",
-      "end": "2026-12-22T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-22/",
+      "id": "suspiciously-elvis-christmas-special",
+      "title": "Suspiciously Elvis Christmas Special",
+      "start": "2026-12-21T18:00:00+00:00",
+      "end": "2026-12-21T18:00:00+00:00",
+      "venue": "Komedia",
+      "description": "&lt;p&gt;An Elvis tribute Christmas special at Komedia.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/suspiciously-elvis-christmas-special/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1477,47 +773,25 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-23",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-23T10:00:00+00:00",
-      "end": "2026-12-23T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-23/",
+      "id": "tipsy-crossbar-carols-with-julie-jepson",
+      "title": "Tipsy Crossbar Carols with Julie Jepson",
+      "start": "2026-12-22T19:00:00+00:00",
+      "end": "2026-12-22T19:00:00+00:00",
+      "venue": "CROSSBAR Brighton",
+      "description": "&lt;p&gt;Carols, Christmas songs and seasonal silliness hosted by Julie Jepson at CROSSBAR.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/tipsy-crossbar-carols-with-julie-jepson/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-24",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-24T10:00:00+00:00",
-      "end": "2026-12-24T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-24/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-25",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-25T10:00:00+00:00",
-      "end": "2026-12-25T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-25/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-26",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-26T10:00:00+00:00",
-      "end": "2026-12-26T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-26/",
+      "id": "elvis-christmas-eve-with-mark-a-wright",
+      "title": "Elvis Christmas Eve with Mark A. Wright",
+      "start": "2026-12-24T20:00:00+00:00",
+      "end": "2026-12-24T20:00:00+00:00",
+      "venue": "Hove Park Tavern",
+      "description": "&lt;p&gt;Elvis tribute act Mark A. Wright plays Christmas Eve at Hove Park Tavern.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/elvis-christmas-eve-with-mark-a-wright/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1543,17 +817,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-27",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-27T10:00:00+00:00",
-      "end": "2026-12-27T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-27/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "christmas-walk-silent-disco",
       "title": "Christmas Walk &amp; Silent Disco",
       "start": "2026-12-27T13:00:00+00:00",
@@ -1562,50 +825,6 @@
       "description": "&lt;p&gt;A short festive walk through Stanmer Park followed by a silent disco.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/events/christmas-walk-silent-disco/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-28",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-28T10:00:00+00:00",
-      "end": "2026-12-28T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-28/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-29",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-29T10:00:00+00:00",
-      "end": "2026-12-29T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-29/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-30",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-30T10:00:00+00:00",
-      "end": "2026-12-30T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-30/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-31",
-      "title": "TIDE &#038; TIME",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2026-12-31/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1620,25 +839,58 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2027-01-01",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-01T10:00:00+00:00",
-      "end": "2027-01-01T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
+      "id": "nye-party-at-crossbar",
+      "title": "NYE Party at CROSSBAR",
+      "start": "2026-12-31T19:00:00+00:00",
+      "end": "2027-01-01T01:30:00+00:00",
+      "venue": "CROSSBAR Brighton",
+      "description": "&lt;p&gt;Ring in 2027 at CROSSBAR, Brighton\\'s women\\'s sports bar, with drink specials and a free shot at midnight.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-01/",
+      "url": "https://brighton.co.uk/whats-on/events/nye-party-at-crossbar/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2027-01-02",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-02T10:00:00+00:00",
-      "end": "2027-01-02T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
+      "id": "boogie-wonderland-70s-disco-nye-party",
+      "title": "Boogie Wonderland: 70s Disco NYE Party",
+      "start": "2026-12-31T22:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "venue": "Komedia",
+      "description": "&lt;p&gt;A 70s disco New Year\\'s Eve party at Komedia.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-02/",
+      "url": "https://brighton.co.uk/whats-on/events/boogie-wonderland-70s-disco-nye-party/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "volks-nye-2026-12-hour-rave-with-fabio-grooverider",
+      "title": "Volks NYE 2026: 12-Hour Rave with Fabio &amp; Grooverider",
+      "start": "2026-12-31T22:00:00+00:00",
+      "end": "2027-01-01T10:00:00+00:00",
+      "venue": "The Volks Nightclub",
+      "description": "&lt;p&gt;A 12-hour New Year\\'s Eve rave at the Volks with drum and bass pioneers Fabio &amp; Grooverider.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/volks-nye-2026-12-hour-rave-with-fabio-grooverider/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "horse-meat-disco-new-years-daytime-disco",
+      "title": "Horse Meat Disco: New Year&#8217;s Daytime Disco",
+      "start": "2027-01-01T17:00:00+00:00",
+      "end": "2027-01-02T00:00:00+00:00",
+      "venue": "Patterns",
+      "description": "&lt;p&gt;Horse Meat Disco\\'s New Year\\'s Day party at Patterns on the seafront.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/horse-meat-disco-new-years-daytime-disco/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "positive-sounds-nyd",
+      "title": "Positive Sounds NYD",
+      "start": "2027-01-01T20:00:00+00:00",
+      "end": "2027-01-02T02:00:00+00:00",
+      "venue": "Ironworks Studios",
+      "description": "&lt;p&gt;Positive Sounds\\' New Year\\'s Day party at Ironworks Studios.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/positive-sounds-nyd/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1653,17 +905,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2027-01-03",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-03T10:00:00+00:00",
-      "end": "2027-01-03T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-03/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "shen-yun",
       "title": "Shen Yun",
       "start": "2027-01-03T17:00:00+00:00",
@@ -1675,17 +916,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2027-01-04",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-04T10:00:00+00:00",
-      "end": "2027-01-04T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-04/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "crossroads-creatives-company",
       "title": "Crossroads Creatives Company",
       "start": "2027-01-04T18:30:00+00:00",
@@ -1694,50 +924,6 @@
       "description": "&lt;p&gt;Crossroads Creatives Company is a weekly community theatre group from Crossroads Theatre CIC, a Brighton non-profit that aims to tackle loneliness and open up the arts. Sessions run on Monday [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/event-crossroads-creatives-company.jpg",
       "url": "https://brighton.co.uk/whats-on/events/crossroads-creatives-company/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-05",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-05T10:00:00+00:00",
-      "end": "2027-01-05T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-05/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-06",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-06T10:00:00+00:00",
-      "end": "2027-01-06T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-06/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-07",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-07T10:00:00+00:00",
-      "end": "2027-01-07T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-07/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-08",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-08T10:00:00+00:00",
-      "end": "2027-01-08T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-08/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1753,17 +939,6 @@
     },
     {
       "id": "2027-01-09",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-09T10:00:00+00:00",
-      "end": "2027-01-09T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-09/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-09",
       "title": "Bottomless Drag Brunch",
       "start": "2027-01-09T14:00:00+00:00",
       "end": "2027-01-09T16:30:00+00:00",
@@ -1771,50 +946,6 @@
       "description": "&lt;p&gt;QWERKY Brunch has a new home at Legends Brighton and we’re bringing the drag, drinks, brunch and chaos with us. Join QWERKY Events every Saturday for one of Brighton’s best [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/bottomless-drag-brunch/2027-01-09/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-10",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-10T10:00:00+00:00",
-      "end": "2027-01-10T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-10/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-11",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-11T10:00:00+00:00",
-      "end": "2027-01-11T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-11/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-12",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-12T10:00:00+00:00",
-      "end": "2027-01-12T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-12/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-13",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-13T10:00:00+00:00",
-      "end": "2027-01-13T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-13/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1826,39 +957,6 @@
       "description": "&lt;p&gt;A Neil Diamond tribute spectacular with Fisher Stevens at Theatre Royal Brighton.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/its-a-beautiful-noise/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-14",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-14T10:00:00+00:00",
-      "end": "2027-01-14T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-14/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-15",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-15T10:00:00+00:00",
-      "end": "2027-01-15T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-15/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-16",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-16T10:00:00+00:00",
-      "end": "2027-01-16T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-16/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1884,83 +982,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2027-01-17",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-17T10:00:00+00:00",
-      "end": "2027-01-17T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-17/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-18",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-18T10:00:00+00:00",
-      "end": "2027-01-18T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-18/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-19",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-19T10:00:00+00:00",
-      "end": "2027-01-19T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-19/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-20",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-20T10:00:00+00:00",
-      "end": "2027-01-20T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-20/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-21",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-21T10:00:00+00:00",
-      "end": "2027-01-21T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-21/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-22",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-22T10:00:00+00:00",
-      "end": "2027-01-22T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-22/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-23",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-23T10:00:00+00:00",
-      "end": "2027-01-23T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-23/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "2027-01-23",
       "title": "Bottomless Drag Brunch",
       "start": "2027-01-23T14:00:00+00:00",
@@ -1980,61 +1001,6 @@
       "description": "&lt;p&gt;Brighton Philharmonic Orchestra and Brighton Festival Chorus perform John Adams\\' Harmonium, with Beethoven\\'s Piano Concerto no.4.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/harmonium-with-brighton-festival-chorus/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-24",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-24T10:00:00+00:00",
-      "end": "2027-01-24T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-24/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-25",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-25T10:00:00+00:00",
-      "end": "2027-01-25T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-25/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-26",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-26T10:00:00+00:00",
-      "end": "2027-01-26T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-26/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-27",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-27T10:00:00+00:00",
-      "end": "2027-01-27T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-27/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-28",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-28T10:00:00+00:00",
-      "end": "2027-01-28T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-28/",
       "source": "Brighton.co.uk"
     },
     {
@@ -2060,17 +1026,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2027-01-29",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-29T10:00:00+00:00",
-      "end": "2027-01-29T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-29/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "jo-whileys-90s-anthems",
       "title": "Jo Whiley&#8217;s 90s Anthems",
       "start": "2027-01-29T18:00:00+00:00",
@@ -2093,6 +1048,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "jack-whitehall-bad-influence-friday",
+      "title": "Jack Whitehall: Bad Influence – Friday",
+      "start": "2027-01-29T20:00:00+00:00",
+      "end": "2027-01-29T20:00:00+00:00",
+      "venue": "Brighton Centre",
+      "description": "&lt;p&gt;Jack Whitehall returns to arena comedy with Bad Influence, a new show packed with unfiltered observations, awkward confessions and mischievous stories. This is one of two separate Brighton Centre performances.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/jack-whitehall-bad-influence-friday/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "brighton-wellbeing-festival",
       "title": "Brighton Wellbeing Festival",
       "start": "2027-01-30T10:00:00+00:00",
@@ -2105,17 +1071,6 @@
     },
     {
       "id": "2027-01-30",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-30T10:00:00+00:00",
-      "end": "2027-01-30T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-30/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-30",
       "title": "Bottomless Drag Brunch",
       "start": "2027-01-30T14:00:00+00:00",
       "end": "2027-01-30T16:30:00+00:00",
@@ -2123,17 +1078,6 @@
       "description": "&lt;p&gt;QWERKY Brunch has a new home at Legends Brighton and we’re bringing the drag, drinks, brunch and chaos with us. Join QWERKY Events every Saturday for one of Brighton’s best [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/bottomless-drag-brunch/2027-01-30/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2027-01-31",
-      "title": "TIDE &#038; TIME",
-      "start": "2027-01-31T10:00:00+00:00",
-      "end": "2027-01-31T16:00:00+00:00",
-      "venue": "Brighton Fishing Museum",
-      "description": "&lt;p&gt;TIDE &amp; TIME is an exhibition of work by artist Laura Callaghan at the Fishing Quarter Gallery on Brighton seafront, open daily from 10am to 4pm, 24 to 29 November. [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/tide-time/2027-01-31/",
       "source": "Brighton.co.uk"
     }
   ]
