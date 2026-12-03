@@ -1,40 +1,7 @@
 {
-  "updated": "2026-12-02T02:29:14Z",
+  "updated": "2026-12-03T07:20:39Z",
   "source": "https://brighton.co.uk/whats-on/",
   "events": [
-    {
-      "id": "october",
-      "title": "Queer Strength Club: Brighton Pop Up",
-      "start": "2026-09-28T19:00:00+01:00",
-      "end": "2026-09-28T20:00:00+01:00",
-      "venue": "FMG Project",
-      "description": "&lt;p&gt;Queer Strength Club returns to Brighton for a one-off special of joyful movement, strength and LGBTQIA+ community connection! Queer Strength Club is back in Brighton for one night! QSC was [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/october/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "november",
-      "title": "OPEN ECO 2026",
-      "start": "2026-10-05T00:00:00+01:00",
-      "end": "2026-11-01T23:59:59+00:00",
-      "venue": "Brighton Seafront Gallery",
-      "description": "&lt;p&gt;OPEN ECO brings together 20 artists selected through an international open call, each presenting a single photographic image responding to the question: how can photography make a difference to the [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-open-eco-2026.jpg",
-      "url": "https://brighton.co.uk/whats-on/november/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "august",
-      "title": "A Fairy Tale of Frost and Fire",
-      "start": "2026-11-21T00:00:00+00:00",
-      "end": "2027-01-10T23:59:59+00:00",
-      "venue": "Royal Pavilion &#038; Garden",
-      "description": "&lt;p&gt;A winter exhibition at the Royal Pavilion, free with Pavilion admission.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/august/",
-      "source": "Brighton.co.uk"
-    },
     {
       "id": "december",
       "title": "A Fairy Tale of Frost and Fire",
@@ -69,17 +36,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "september",
-      "title": "A Fairy Tale of Frost and Fire",
-      "start": "2026-11-21T00:00:00+00:00",
-      "end": "2027-01-10T23:59:59+00:00",
-      "venue": "Royal Pavilion &#038; Garden",
-      "description": "&lt;p&gt;A winter exhibition at the Royal Pavilion, free with Pavilion admission.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/september/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "santas-grotto-at-dobbies-brighton",
       "title": "Santa&#8217;s Grotto at Dobbies Brighton",
       "start": "2026-11-21T10:00:00+00:00",
@@ -99,17 +55,6 @@
       "description": "&lt;p&gt;A family mouse hunt trail at Brighton Museum &amp; Art Gallery.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/were-going-on-a-mouse-hunt/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-story-trail-auction",
-      "title": "The Story Trail Auction",
-      "start": "2026-11-30T18:00:00+00:00",
-      "end": "2026-11-30T23:00:00+00:00",
-      "venue": "The Wing at the Brighton Centre",
-      "description": "&lt;p&gt;After The Story Trail, the 30 large BookBench sculptures will be auctioned to find their permanent homes and raise money for Amaze, the Sussex charity supporting families with disabled children [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/event-story-trail-auction.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/the-story-trail-auction/",
       "source": "Brighton.co.uk"
     },
     {
