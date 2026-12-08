@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:00:19Z",
+  "updated": "2026-12-08T18:28:08Z",
   "source": "https://brighton.co.uk/whats-on/",
   "events": [
     {
@@ -80,14 +80,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "santa-bus",
-      "title": "Santa Bus",
+      "id": "2026-12-01",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
       "start": "2026-12-01T17:00:00+00:00",
       "end": "2026-12-01T20:30:00+00:00",
       "venue": "Various locations across Brighton &#038; Hove",
-      "description": "&lt;p&gt;Brighton &amp; Hove Buses\\' Santa Bus visits a different neighbourhood each evening, raising money for local charities.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/santa-bus/",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-01/",
       "source": "Brighton.co.uk"
     },
     {
@@ -102,6 +102,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2026-12-02",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
+      "start": "2026-12-02T17:00:00+00:00",
+      "end": "2026-12-02T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-02/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "brighton-social-book-swap",
       "title": "Brighton Social Book Swap",
       "start": "2026-12-02T18:30:00+00:00",
@@ -110,17 +121,6 @@
       "description": "&lt;p&gt;A social book swap evening at Fabrica.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/brighton-social-book-swap/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-dark-origins-of-christmas-demons-witches-twelfth-night",
-      "title": "The Dark Origins of Christmas: Demons, Witches &amp; Twelfth Night",
-      "start": "2026-12-02T19:00:00+00:00",
-      "end": "2026-12-02T21:30:00+00:00",
-      "venue": "Brighthelm Centre",
-      "description": "&lt;p&gt;A Seed Talks evening on the darker folklore behind Christmas, from demons and witches to Twelfth Night.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/the-dark-origins-of-christmas-demons-witches-twelfth-night/",
       "source": "Brighton.co.uk"
     },
     {
@@ -135,6 +135,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2026-12-03",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
+      "start": "2026-12-03T17:00:00+00:00",
+      "end": "2026-12-03T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-03/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "christmas-shopping-and-social-event",
       "title": "Christmas Shopping and Social Event",
       "start": "2026-12-03T18:00:00+00:00",
@@ -146,36 +157,25 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "the-flour-pot-fiveways-christmas-market",
-      "title": "The Flour Pot Fiveways Christmas Market",
-      "start": "2026-12-03T18:00:00+00:00",
-      "end": "2026-12-03T22:00:00+00:00",
-      "venue": "The Flour Pot Bakery &#8211; Fiveways",
-      "description": "&lt;p&gt;The Flour Pot Bakery Christmas Market at Fiveways, with over 20 local traders, festive cocktails and hot food.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/the-flour-pot-fiveways-christmas-market/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "free-salsa-and-bachata-night",
+      "id": "2026-12-03",
       "title": "Free Salsa and Bachata Night",
       "start": "2026-12-03T19:00:00+00:00",
       "end": "2026-12-04T00:00:00+00:00",
       "venue": "Revolution Brighton",
-      "description": "&lt;p&gt;Free salsa and bachata workshops followed by a party at Revolution on West Street.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;Salsa Zone runs free salsa and bachata dance workshops followed by a party at Revolution on West Street, on two Thursdays in December.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/free-salsa-and-bachata-night/",
+      "url": "https://brighton.co.uk/whats-on/free-salsa-and-bachata-night/2026-12-03/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "father-christmas-at-the-royal-pavilion",
+      "id": "2026-12-04",
       "title": "Father Christmas at the Royal Pavilion",
       "start": "2026-12-04T10:00:00+00:00",
       "end": "2026-12-04T17:00:00+00:00",
       "venue": "Royal Pavilion &#038; Garden",
-      "description": "&lt;p&gt;Meet Father Christmas at the Royal Pavilion on selected December dates.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/father-christmas-at-the-royal-pavilion/",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-04/",
       "source": "Brighton.co.uk"
     },
     {
@@ -190,25 +190,36 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "one-garden-winter-festival",
+      "id": "2026-12-04",
       "title": "One Garden Winter Festival",
       "start": "2026-12-04T12:00:00+00:00",
       "end": "2026-12-04T19:00:00+00:00",
       "venue": "One Garden Brighton",
-      "description": "&lt;p&gt;Two free festive weekends of makers, food, music and seasonal activities at One Garden Brighton.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;One Garden Brighton in Stanmer Park holds its Winter Festival over two weekends, 4-6 and 11-13 December, 12pm to 7pm, with local makers, food, live music and seasonal activities. Entry [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/one-garden-winter-festival/",
+      "url": "https://brighton.co.uk/whats-on/one-garden-winter-festival/2026-12-04/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "breakfast-with-elves-at-the-ivy-in-the-lanes",
+      "id": "2026-12-05",
+      "title": "Artists Open Houses Winter Festival",
+      "start": "2026-12-05T00:00:00+00:00",
+      "end": "2026-12-06T23:59:59+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;The Artists Open Houses Winter festival runs over three weekends, 28-29 November, 5-6 December and 12-13 December, with artists and makers opening their homes and studios across Brighton &amp; Hove. [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/artists-open-houses-winter-festival/2026-12-05/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-05",
       "title": "Breakfast with Elves at The Ivy in the Lanes",
       "start": "2026-12-05T09:00:00+00:00",
       "end": "2026-12-05T11:45:00+00:00",
       "venue": "The Ivy in the Lanes",
       "description": "&lt;p&gt;The Ivy\\'s mischievous elves return for festive family breakfasts at The Ivy in the Lanes on 5, 6, 12, 13, 19, 20, 22 and 23 December, with tables bookable between [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/event-breakfast-with-elves-at-the-ivy-in-the-lanes.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/breakfast-with-elves-at-the-ivy-in-the-lanes/",
+      "url": "https://brighton.co.uk/whats-on/breakfast-with-elves-at-the-ivy-in-the-lanes/2026-12-05/",
       "source": "Brighton.co.uk"
     },
     {
@@ -245,6 +256,28 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2026-12-06",
+      "title": "Breakfast with Elves at The Ivy in the Lanes",
+      "start": "2026-12-06T09:00:00+00:00",
+      "end": "2026-12-06T11:45:00+00:00",
+      "venue": "The Ivy in the Lanes",
+      "description": "&lt;p&gt;The Ivy\\'s mischievous elves return for festive family breakfasts at The Ivy in the Lanes on 5, 6, 12, 13, 19, 20, 22 and 23 December, with tables bookable between [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-breakfast-with-elves-at-the-ivy-in-the-lanes.jpg",
+      "url": "https://brighton.co.uk/whats-on/breakfast-with-elves-at-the-ivy-in-the-lanes/2026-12-06/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-06",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-06T10:00:00+00:00",
+      "end": "2026-12-06T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-06/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "family-carols-at-st-peters",
       "title": "Family Carols at St Peter&#8217;s",
       "start": "2026-12-06T10:30:00+00:00",
@@ -256,25 +289,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "a-very-festive-wedding-show",
-      "title": "A VERY Festive Wedding Show",
-      "start": "2026-12-06T11:00:00+00:00",
-      "end": "2026-12-06T15:00:00+00:00",
-      "venue": "PLATF9RM &#8211; Hove",
-      "description": "&lt;p&gt;The UK’s cosiest wedding fair is coming to Brighton! &lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/a-very-festive-wedding-show/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "italian-christmas-market",
-      "title": "Italian Christmas Market",
-      "start": "2026-12-06T11:00:00+00:00",
-      "end": "2026-12-06T18:00:00+00:00",
-      "venue": "Jubilee Square",
-      "description": "&lt;p&gt;Natale a Brighton: an Italian Christmas market with food, music and family entertainment in Jubilee Square.&lt;/p&gt;\\n",
+      "id": "2026-12-07",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
+      "start": "2026-12-07T17:00:00+00:00",
+      "end": "2026-12-07T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/italian-christmas-market/",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-07/",
       "source": "Brighton.co.uk"
     },
     {
@@ -286,6 +308,17 @@
       "description": "&lt;p&gt;The festive romcom The Holiday is shown on a cinema-sized screen at the Brighton Centre on Monday 7 December, with its score played live by a full concert orchestra. Doors [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/events/the-holiday-in-concert-film-with-live-orchestra/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-08",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
+      "start": "2026-12-08T17:00:00+00:00",
+      "end": "2026-12-08T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-08/",
       "source": "Brighton.co.uk"
     },
     {
@@ -322,6 +355,28 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2026-12-09",
+      "title": "The Gift",
+      "start": "2026-12-09T19:30:00+00:00",
+      "end": "2026-12-09T22:00:00+00:00",
+      "venue": "The Old Market",
+      "description": "&lt;p&gt;The Gift is a midwinter dining show at The Old Market in Hove, combining performance with a festive feast, from Wednesday 2 to Wednesday 23 December. Ages 16+.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/the-gift/2026-12-09/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-09",
+      "title": "Bill Bailey: Vaudevillean",
+      "start": "2026-12-09T20:00:00+00:00",
+      "end": "2026-12-09T22:30:00+00:00",
+      "venue": "Brighton Centre",
+      "description": "&lt;p&gt;Bill Bailey brings Vaudevillean, a show of comedy, songs and music inspired by the old variety stage, to the Brighton Centre on Tuesday 1, Wednesday 9 and Thursday 10 December. [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/bill-bailey-vaudevillean/2026-12-09/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "the-flour-pot-first-avenue-christmas-market",
       "title": "The Flour Pot First Avenue Christmas Market",
       "start": "2026-12-10T18:00:00+00:00",
@@ -333,25 +388,58 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "comedy-crackers",
-      "title": "Comedy Crackers",
-      "start": "2026-12-11T19:30:00+00:00",
-      "end": "2026-12-11T22:00:00+00:00",
-      "venue": "Theatre Royal Brighton",
-      "description": "&lt;p&gt;A Christmas stand-up comedy night at Theatre Royal Brighton.&lt;/p&gt;\\n",
+      "id": "2026-12-10",
+      "title": "Komedia Christmas Party",
+      "start": "2026-12-10T18:30:00+00:00",
+      "end": "2026-12-10T23:30:00+00:00",
+      "venue": "Komedia",
+      "description": "&lt;p&gt;Join in the Christmas fun with Komedia’s month-long run of festive parties featuring a three-course Christmas dinner, award-winning comedy show, and dancing until late – all under one roof. &quot;I [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/comedy-crackers/",
+      "url": "https://brighton.co.uk/whats-on/komedia-christmas-party/2026-12-10/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "very-mary-xmas",
-      "title": "Very Mary Xmas",
-      "start": "2026-12-11T19:30:00+00:00",
-      "end": "2026-12-11T21:00:00+00:00",
-      "venue": "St Luke&#8217;s Church",
-      "description": "&lt;p&gt;Resound and Rebelles choirs sing Christmas at St Luke\\'s Church, Queen\\'s Park.&lt;/p&gt;\\n",
+      "id": "2026-12-10",
+      "title": "Free Salsa and Bachata Night",
+      "start": "2026-12-10T19:00:00+00:00",
+      "end": "2026-12-10T23:30:00+00:00",
+      "venue": "Revolution Brighton",
+      "description": "&lt;p&gt;Salsa Zone runs free salsa and bachata dance workshops followed by a party at Revolution on West Street, on two Thursdays in December.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/free-salsa-and-bachata-night/2026-12-10/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-11",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-11T10:00:00+00:00",
+      "end": "2026-12-11T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-11/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-11",
+      "title": "One Garden Winter Festival",
+      "start": "2026-12-11T12:00:00+00:00",
+      "end": "2026-12-11T19:00:00+00:00",
+      "venue": "One Garden Brighton",
+      "description": "&lt;p&gt;One Garden Brighton in Stanmer Park holds its Winter Festival over two weekends, 4-6 and 11-13 December, 12pm to 7pm, with local makers, food, live music and seasonal activities. Entry [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/very-mary-xmas/",
+      "url": "https://brighton.co.uk/whats-on/one-garden-winter-festival/2026-12-11/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-11",
+      "title": "Komedia Christmas Party",
+      "start": "2026-12-11T18:30:00+00:00",
+      "end": "2026-12-11T23:30:00+00:00",
+      "venue": "Komedia",
+      "description": "&lt;p&gt;Join in the Christmas fun with Komedia’s month-long run of festive parties featuring a three-course Christmas dinner, award-winning comedy show, and dancing until late – all under one roof. &quot;I [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/komedia-christmas-party/2026-12-11/",
       "source": "Brighton.co.uk"
     },
     {
@@ -366,14 +454,36 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "victorian-christmas-family-workshop",
-      "title": "Victorian Christmas Family Workshop",
-      "start": "2026-12-12T10:30:00+00:00",
-      "end": "2026-12-12T12:30:00+00:00",
-      "venue": "Theatre Royal Brighton",
-      "description": "&lt;p&gt;A Victorian Christmas workshop for children aged 6 to 12 and their adults at Theatre Royal Brighton.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/victorian-christmas-family-workshop/",
+      "id": "2026-12-12",
+      "title": "Artists Open Houses Winter Festival",
+      "start": "2026-12-12T00:00:00+00:00",
+      "end": "2026-12-13T23:59:59+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;The Artists Open Houses Winter festival runs over three weekends, 28-29 November, 5-6 December and 12-13 December, with artists and makers opening their homes and studios across Brighton &amp; Hove. [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/artists-open-houses-winter-festival/2026-12-12/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-12",
+      "title": "Breakfast with Elves at The Ivy in the Lanes",
+      "start": "2026-12-12T09:00:00+00:00",
+      "end": "2026-12-12T11:45:00+00:00",
+      "venue": "The Ivy in the Lanes",
+      "description": "&lt;p&gt;The Ivy\\'s mischievous elves return for festive family breakfasts at The Ivy in the Lanes on 5, 6, 12, 13, 19, 20, 22 and 23 December, with tables bookable between [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-breakfast-with-elves-at-the-ivy-in-the-lanes.jpg",
+      "url": "https://brighton.co.uk/whats-on/breakfast-with-elves-at-the-ivy-in-the-lanes/2026-12-12/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-12",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-12T10:00:00+00:00",
+      "end": "2026-12-12T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-12/",
       "source": "Brighton.co.uk"
     },
     {
@@ -385,17 +495,6 @@
       "description": "&lt;p&gt;Buzzing Christmas Makers Fair in the heart of Brighton with 70 exhibitors, inside &amp; out, mulled wine &amp; festive bar -free entry!&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/outside-gazebos.jpg",
       "url": "https://brighton.co.uk/whats-on/festive-makers-market/2026-12-12/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "seaside-siblinghood-holistic-craft-fair-winter-solstice",
-      "title": "Seaside Siblinghood Holistic Craft Fair: Winter Solstice",
-      "start": "2026-12-12T11:00:00+00:00",
-      "end": "2026-12-12T17:00:00+00:00",
-      "venue": "Brighton Unitarian Church",
-      "description": "&lt;p&gt;A free winter solstice holistic craft fair at Brighton Unitarian Church.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/seaside-siblinghood-holistic-craft-fair-winter-solstice/",
       "source": "Brighton.co.uk"
     },
     {
@@ -411,6 +510,28 @@
     },
     {
       "id": "2026-12-13",
+      "title": "Breakfast with Elves at The Ivy in the Lanes",
+      "start": "2026-12-13T09:00:00+00:00",
+      "end": "2026-12-13T11:45:00+00:00",
+      "venue": "The Ivy in the Lanes",
+      "description": "&lt;p&gt;The Ivy\\'s mischievous elves return for festive family breakfasts at The Ivy in the Lanes on 5, 6, 12, 13, 19, 20, 22 and 23 December, with tables bookable between [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-breakfast-with-elves-at-the-ivy-in-the-lanes.jpg",
+      "url": "https://brighton.co.uk/whats-on/breakfast-with-elves-at-the-ivy-in-the-lanes/2026-12-13/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-13",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-13T10:00:00+00:00",
+      "end": "2026-12-13T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-13/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-13",
       "title": "Brighton&#8217;s Festive Makers Market",
       "start": "2026-12-13T10:30:00+00:00",
       "end": "2026-12-13T16:30:00+00:00",
@@ -418,28 +539,6 @@
       "description": "&lt;p&gt;Buzzing Christmas Makers Fair in the heart of Brighton with 70 exhibitors, inside &amp; out, mulled wine &amp; festive bar -free entry!&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/outside-gazebos.jpg",
       "url": "https://brighton.co.uk/whats-on/festive-makers-market/2026-12-13/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "crafty-christmas-wonderful-winter-in-a-box",
-      "title": "Crafty Christmas: Wonderful Winter in a Box",
-      "start": "2026-12-13T11:00:00+00:00",
-      "end": "2026-12-13T12:00:00+00:00",
-      "venue": "Brighton Dome &#8211; Anita&#8217;s Room",
-      "description": "&lt;p&gt;A relaxed Christmas craft workshop where children and their grown ups make a winter scene in a box&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/crafty-christmas-wonderful-winter-in-a-box/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "santas-grotto-at-shelter-hall",
-      "title": "Santa&#8217;s Grotto at Shelter Hall",
-      "start": "2026-12-13T12:00:00+00:00",
-      "end": "2026-12-13T18:00:00+00:00",
-      "venue": "Shelter Hall",
-      "description": "&lt;p&gt;Santa\\'s grotto at Shelter Hall on the seafront on two December Sundays.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/santas-grotto-at-shelter-hall/",
       "source": "Brighton.co.uk"
     },
     {
@@ -465,47 +564,58 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "comedy-at-christmas-the-best-of-edinburgh-fringe",
-      "title": "Comedy at Christmas: The Best of Edinburgh Fringe",
-      "start": "2026-12-14T19:30:00+00:00",
-      "end": "2026-12-14T22:30:00+00:00",
-      "venue": "Komedia",
-      "description": "&lt;p&gt;Fringe favourites in a Christmas comedy night at Komedia.&lt;/p&gt;\\n",
+      "id": "2026-12-14",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
+      "start": "2026-12-14T17:00:00+00:00",
+      "end": "2026-12-14T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/comedy-at-christmas-the-best-of-edinburgh-fringe/",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-14/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "christmas-regency-cream-teas",
+      "id": "1",
       "title": "Christmas Regency Cream Teas",
       "start": "2026-12-15T14:00:00+00:00",
       "end": "2026-12-15T15:30:00+00:00",
       "venue": "Royal Pavilion &#038; Garden",
-      "description": "&lt;p&gt;Festive Regency cream teas in the Royal Pavilion\\'s King William IV Room.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;Enjoy a Christmas Regency cream tea in the King William IV Room at the Royal Pavilion on Tuesday 15 and Tuesday 22 December, with sittings at 2pm and 4pm. Tickets [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/christmas-regency-cream-teas/",
+      "url": "https://brighton.co.uk/whats-on/christmas-regency-cream-teas/2026-12-15/1/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "the-darkness",
-      "title": "The Darkness",
-      "start": "2026-12-15T18:00:00+00:00",
-      "end": "2026-12-15T22:30:00+00:00",
-      "venue": "Brighton Centre",
-      "description": "&lt;p&gt;The Darkness bring their greatest hits arena tour to the Brighton Centre.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/the-darkness/",
+      "id": "2",
+      "title": "Christmas Regency Cream Teas",
+      "start": "2026-12-15T16:00:00+00:00",
+      "end": "2026-12-15T17:30:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Enjoy a Christmas Regency cream tea in the King William IV Room at the Royal Pavilion on Tuesday 15 and Tuesday 22 December, with sittings at 2pm and 4pm. Tickets [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/christmas-regency-cream-teas/2026-12-15/2/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "the-brighton-gals-christmas-party",
-      "title": "The Brighton Gals Christmas Party",
-      "start": "2026-12-15T19:00:00+00:00",
-      "end": "2026-12-15T22:00:00+00:00",
-      "venue": "The Cow",
-      "description": "&lt;p&gt;Christmas music bingo and a festive get-together with The Brighton Gals at The Cow.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/the-brighton-gals-christmas-party/",
+      "id": "2026-12-15",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
+      "start": "2026-12-15T17:00:00+00:00",
+      "end": "2026-12-15T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-15/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-16",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
+      "start": "2026-12-16T17:00:00+00:00",
+      "end": "2026-12-16T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-16/",
       "source": "Brighton.co.uk"
     },
     {
@@ -531,6 +641,50 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2026-12-17",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
+      "start": "2026-12-17T17:00:00+00:00",
+      "end": "2026-12-17T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-17/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-17",
+      "title": "Komedia Christmas Party",
+      "start": "2026-12-17T18:30:00+00:00",
+      "end": "2026-12-17T23:30:00+00:00",
+      "venue": "Komedia",
+      "description": "&lt;p&gt;Join in the Christmas fun with Komedia’s month-long run of festive parties featuring a three-course Christmas dinner, award-winning comedy show, and dancing until late – all under one roof. &quot;I [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/komedia-christmas-party/2026-12-17/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-17",
+      "title": "The Gift",
+      "start": "2026-12-17T19:30:00+00:00",
+      "end": "2026-12-17T22:00:00+00:00",
+      "venue": "The Old Market",
+      "description": "&lt;p&gt;The Gift is a midwinter dining show at The Old Market in Hove, combining performance with a festive feast, from Wednesday 2 to Wednesday 23 December. Ages 16+.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/the-gift/2026-12-17/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-18",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-18T10:00:00+00:00",
+      "end": "2026-12-18T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-18/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "the-christmas-cracker",
       "title": "The Christmas Cracker",
       "start": "2026-12-18T14:00:00+00:00",
@@ -542,25 +696,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "christmas-banquets-at-the-royal-pavilion",
-      "title": "Christmas Banquets at the Royal Pavilion",
-      "start": "2026-12-18T18:30:00+00:00",
-      "end": "2026-12-18T23:00:00+00:00",
-      "venue": "Royal Pavilion &#038; Garden",
-      "description": "&lt;p&gt;Over-18s Christmas banquets at the Royal Pavilion.&lt;/p&gt;\\n",
+      "id": "2026-12-18",
+      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
+      "start": "2026-12-18T17:00:00+00:00",
+      "end": "2026-12-18T20:30:00+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
+      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/christmas-banquets-at-the-royal-pavilion/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "brighton-xmas-hoedown",
-      "title": "Brighton Xmas Hoedown",
-      "start": "2026-12-18T19:30:00+00:00",
-      "end": "2026-12-18T23:00:00+00:00",
-      "venue": "Brighton Racecourse",
-      "description": "&lt;p&gt;Brighton Xmas Hoedown returns to Brighton Racecourse for a Christmas country night with live country music, just-for-fun line dancing and a Western-themed party atmosphere. The event features a live country [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/brighton-xmas-hoedown/",
+      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-18/",
       "source": "Brighton.co.uk"
     },
     {
@@ -575,6 +718,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2026-12-19",
+      "title": "Breakfast with Elves at The Ivy in the Lanes",
+      "start": "2026-12-19T09:00:00+00:00",
+      "end": "2026-12-19T11:45:00+00:00",
+      "venue": "The Ivy in the Lanes",
+      "description": "&lt;p&gt;The Ivy\\'s mischievous elves return for festive family breakfasts at The Ivy in the Lanes on 5, 6, 12, 13, 19, 20, 22 and 23 December, with tables bookable between [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-breakfast-with-elves-at-the-ivy-in-the-lanes.jpg",
+      "url": "https://brighton.co.uk/whats-on/breakfast-with-elves-at-the-ivy-in-the-lanes/2026-12-19/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "father-christmas-at-preston-manor",
       "title": "Father Christmas at Preston Manor",
       "start": "2026-12-19T10:00:00+00:00",
@@ -586,25 +740,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "giant-bubble-show-with-samsam-bubbleman-2026-show",
-      "title": "Giant Bubble Show with Samsam Bubbleman! 2026 Show",
-      "start": "2026-12-19T11:00:00+00:00",
-      "end": "2026-12-19T12:00:00+00:00",
-      "venue": "Ironworks Studios",
-      "description": "&lt;p&gt;Get ready to be BLOWN AWAY by 12 x Guinness Record breaker, Samsam Bubbleman - the world\\'s leading &quot;Bubbleologist&quot; and his incredible GIANT BUBBLE SHOW! SQUARE bubbles, Bubble Vortexes, Caterpillar [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/giant-bubble-show-with-samsam-bubbleman-2026-show/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "penguin-by-longnose-puppets",
-      "title": "Penguin by Longnose Puppets",
-      "start": "2026-12-19T11:00:00+00:00",
-      "end": "2026-12-19T12:00:00+00:00",
-      "venue": "Komedia",
-      "description": "&lt;p&gt;A puppet show for ages 2 to 8 at Komedia over Christmas week.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/penguin-by-longnose-puppets/",
+      "id": "2026-12-19",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-19T10:00:00+00:00",
+      "end": "2026-12-19T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-19/",
       "source": "Brighton.co.uk"
     },
     {
@@ -630,6 +773,28 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2026-12-20",
+      "title": "Breakfast with Elves at The Ivy in the Lanes",
+      "start": "2026-12-20T09:00:00+00:00",
+      "end": "2026-12-20T11:45:00+00:00",
+      "venue": "The Ivy in the Lanes",
+      "description": "&lt;p&gt;The Ivy\\'s mischievous elves return for festive family breakfasts at The Ivy in the Lanes on 5, 6, 12, 13, 19, 20, 22 and 23 December, with tables bookable between [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-breakfast-with-elves-at-the-ivy-in-the-lanes.jpg",
+      "url": "https://brighton.co.uk/whats-on/breakfast-with-elves-at-the-ivy-in-the-lanes/2026-12-20/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-20",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-20T10:00:00+00:00",
+      "end": "2026-12-20T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-20/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "the-adventures-of-the-little-red-hen",
       "title": "The Adventures of the Little Red Hen",
       "start": "2026-12-20T11:00:00+00:00",
@@ -638,28 +803,6 @@
       "description": "&lt;p&gt;A family Christmas show for ages 3+ at the Corn Exchange.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/events/the-adventures-of-the-little-red-hen/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "the-christmas-pier-experience",
-      "title": "The Christmas Pier Experience",
-      "start": "2026-12-20T14:30:00+00:00",
-      "end": "2026-12-20T17:00:00+00:00",
-      "venue": "Brighton Palace Pier",
-      "description": "&lt;p&gt;A Christmas show at Palm Court on Brighton Palace Pier, 20 to 23 December.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/the-christmas-pier-experience/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "carols-by-candlelight-at-st-peters",
-      "title": "Carols by Candlelight at St Peter&#8217;s",
-      "start": "2026-12-20T17:00:00+00:00",
-      "end": "2026-12-20T18:00:00+00:00",
-      "venue": "St Peter&#8217;s Church",
-      "description": "&lt;p&gt;Carols by candlelight at St Peter\\'s Church at 5pm and 7pm.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/carols-by-candlelight-at-st-peters/",
       "source": "Brighton.co.uk"
     },
     {
@@ -685,47 +828,102 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "suspiciously-elvis-christmas-special",
-      "title": "Suspiciously Elvis Christmas Special",
-      "start": "2026-12-21T18:00:00+00:00",
-      "end": "2026-12-21T18:00:00+00:00",
-      "venue": "Komedia",
-      "description": "&lt;p&gt;An Elvis tribute Christmas special at Komedia.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/suspiciously-elvis-christmas-special/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "anton-at-christmas",
-      "title": "Anton at Christmas",
-      "start": "2026-12-22T18:30:00+00:00",
-      "end": "2026-12-22T21:30:00+00:00",
-      "venue": "Brighton Centre",
-      "description": "&lt;p&gt;Anton Du Beke brings his new festive show of music and dancing to the Brighton Centre.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/anton-at-christmas/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "taylor-swift-a-celebration",
-      "title": "Taylor Swift: A Celebration",
-      "start": "2026-12-22T19:00:00+00:00",
-      "end": "2026-12-22T21:30:00+00:00",
-      "venue": "Ironworks Studios",
-      "description": "&lt;p&gt;Sing along to a sensational night of live performances celebrating the hits of Taylor Swift! AGE LIMIT: All ages welcome. Anyone under 18 MUST be accompanied by an adult Taylor [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/taylor-swift-a-celebration/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "tipsy-crossbar-carols-with-julie-jepson",
-      "title": "Tipsy Crossbar Carols with Julie Jepson",
-      "start": "2026-12-22T19:00:00+00:00",
-      "end": "2026-12-22T19:00:00+00:00",
-      "venue": "CROSSBAR Brighton",
-      "description": "&lt;p&gt;Carols, Christmas songs and seasonal silliness hosted by Julie Jepson at CROSSBAR.&lt;/p&gt;\\n",
+      "id": "2026-12-21",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-21T10:00:00+00:00",
+      "end": "2026-12-21T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/tipsy-crossbar-carols-with-julie-jepson/",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-21/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-22",
+      "title": "Breakfast with Elves at The Ivy in the Lanes",
+      "start": "2026-12-22T09:00:00+00:00",
+      "end": "2026-12-22T11:45:00+00:00",
+      "venue": "The Ivy in the Lanes",
+      "description": "&lt;p&gt;The Ivy\\'s mischievous elves return for festive family breakfasts at The Ivy in the Lanes on 5, 6, 12, 13, 19, 20, 22 and 23 December, with tables bookable between [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-breakfast-with-elves-at-the-ivy-in-the-lanes.jpg",
+      "url": "https://brighton.co.uk/whats-on/breakfast-with-elves-at-the-ivy-in-the-lanes/2026-12-22/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-22",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-22T10:00:00+00:00",
+      "end": "2026-12-22T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-22/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-22",
+      "title": "Santa in the Sky",
+      "start": "2026-12-22T11:00:00+00:00",
+      "end": "2026-12-22T13:00:00+00:00",
+      "venue": "Brighton i360",
+      "description": "&lt;p&gt;Santa in the Sky takes families up Brighton i360 with Santa on 12, 13 and 19 to 24 December. Flights are at 11.30am and 12.30pm on Saturdays and 11am and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-in-the-sky/2026-12-22/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-23",
+      "title": "Breakfast with Elves at The Ivy in the Lanes",
+      "start": "2026-12-23T09:00:00+00:00",
+      "end": "2026-12-23T11:45:00+00:00",
+      "venue": "The Ivy in the Lanes",
+      "description": "&lt;p&gt;The Ivy\\'s mischievous elves return for festive family breakfasts at The Ivy in the Lanes on 5, 6, 12, 13, 19, 20, 22 and 23 December, with tables bookable between [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-breakfast-with-elves-at-the-ivy-in-the-lanes.jpg",
+      "url": "https://brighton.co.uk/whats-on/breakfast-with-elves-at-the-ivy-in-the-lanes/2026-12-23/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-23",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-23T10:00:00+00:00",
+      "end": "2026-12-23T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-23/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-23",
+      "title": "Santa in the Sky",
+      "start": "2026-12-23T11:00:00+00:00",
+      "end": "2026-12-23T13:00:00+00:00",
+      "venue": "Brighton i360",
+      "description": "&lt;p&gt;Santa in the Sky takes families up Brighton i360 with Santa on 12, 13 and 19 to 24 December. Flights are at 11.30am and 12.30pm on Saturdays and 11am and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-in-the-sky/2026-12-23/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-24",
+      "title": "Father Christmas at the Royal Pavilion",
+      "start": "2026-12-24T10:00:00+00:00",
+      "end": "2026-12-24T17:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;Families can visit Father Christmas at the Royal Pavilion on 4-6 December, 11-13 December and every day from 18 to 24 December. Time slots start from 10am and tickets include [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-the-royal-pavilion/2026-12-24/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-24",
+      "title": "Santa in the Sky",
+      "start": "2026-12-24T11:00:00+00:00",
+      "end": "2026-12-24T13:00:00+00:00",
+      "venue": "Brighton i360",
+      "description": "&lt;p&gt;Santa in the Sky takes families up Brighton i360 with Santa on 12, 13 and 19 to 24 December. Flights are at 11.30am and 12.30pm on Saturdays and 11am and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-in-the-sky/2026-12-24/",
       "source": "Brighton.co.uk"
     },
     {
@@ -762,6 +960,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2026-12-26",
+      "title": "Legally Blonde",
+      "start": "2026-12-26T19:30:00+00:00",
+      "end": "2026-12-26T21:50:00+00:00",
+      "venue": "Theatre Royal Brighton",
+      "description": "&lt;p&gt;Legally Blonde the musical comes to Theatre Royal Brighton for the festive season, from Tuesday 15 December 2026 to Saturday 2 January 2027, including New Year\\'s Eve, with evening and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/legally-blonde/2026-12-26/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "christmas-walk-silent-disco",
       "title": "Christmas Walk &amp; Silent Disco",
       "start": "2026-12-27T13:00:00+00:00",
@@ -770,6 +979,61 @@
       "description": "&lt;p&gt;A short festive walk through Stanmer Park followed by a silent disco.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/events/christmas-walk-silent-disco/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-27",
+      "title": "Legally Blonde",
+      "start": "2026-12-27T19:30:00+00:00",
+      "end": "2026-12-27T21:50:00+00:00",
+      "venue": "Theatre Royal Brighton",
+      "description": "&lt;p&gt;Legally Blonde the musical comes to Theatre Royal Brighton for the festive season, from Tuesday 15 December 2026 to Saturday 2 January 2027, including New Year\\'s Eve, with evening and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/legally-blonde/2026-12-27/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-28",
+      "title": "Legally Blonde",
+      "start": "2026-12-28T19:30:00+00:00",
+      "end": "2026-12-28T21:50:00+00:00",
+      "venue": "Theatre Royal Brighton",
+      "description": "&lt;p&gt;Legally Blonde the musical comes to Theatre Royal Brighton for the festive season, from Tuesday 15 December 2026 to Saturday 2 January 2027, including New Year\\'s Eve, with evening and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/legally-blonde/2026-12-28/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-29",
+      "title": "Legally Blonde",
+      "start": "2026-12-29T19:30:00+00:00",
+      "end": "2026-12-29T21:50:00+00:00",
+      "venue": "Theatre Royal Brighton",
+      "description": "&lt;p&gt;Legally Blonde the musical comes to Theatre Royal Brighton for the festive season, from Tuesday 15 December 2026 to Saturday 2 January 2027, including New Year\\'s Eve, with evening and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/legally-blonde/2026-12-29/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-30",
+      "title": "Legally Blonde",
+      "start": "2026-12-30T19:30:00+00:00",
+      "end": "2026-12-30T21:50:00+00:00",
+      "venue": "Theatre Royal Brighton",
+      "description": "&lt;p&gt;Legally Blonde the musical comes to Theatre Royal Brighton for the festive season, from Tuesday 15 December 2026 to Saturday 2 January 2027, including New Year\\'s Eve, with evening and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/legally-blonde/2026-12-30/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-30",
+      "title": "Cool-Aid Comedy",
+      "start": "2026-12-30T20:00:00+00:00",
+      "end": "2026-12-30T22:00:00+00:00",
+      "venue": "Caroline of Brunswick",
+      "description": "&lt;p&gt;Cool-Aid Comedy is a free stand-up night every Wednesday at the Caroline of Brunswick on Ditchling Road. Entry is from 7.30pm and comedy starts at 8pm; reserving a seat is [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/cool-aid-comedy/2026-12-30/",
       "source": "Brighton.co.uk"
     },
     {
@@ -847,6 +1111,17 @@
       "description": "&lt;p&gt;QWERKY Brunch has a new home at Legends Brighton and we’re bringing the drag, drinks, brunch and chaos with us. Join QWERKY Events every Saturday for one of Brighton’s best [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/bottomless-drag-brunch/2027-01-02/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-02",
+      "title": "Legally Blonde",
+      "start": "2027-01-02T19:30:00+00:00",
+      "end": "2027-01-02T21:50:00+00:00",
+      "venue": "Theatre Royal Brighton",
+      "description": "&lt;p&gt;Legally Blonde the musical comes to Theatre Royal Brighton for the festive season, from Tuesday 15 December 2026 to Saturday 2 January 2027, including New Year\\'s Eve, with evening and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/legally-blonde/2027-01-02/",
       "source": "Brighton.co.uk"
     },
     {
