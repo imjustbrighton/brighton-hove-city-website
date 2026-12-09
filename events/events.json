@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:28:08Z",
+  "updated": "2026-12-09T11:27:34Z",
   "source": "https://brighton.co.uk/whats-on/",
   "events": [
     {
@@ -1298,6 +1298,171 @@
       "description": "&lt;p&gt;QWERKY Brunch has a new home at Legends Brighton and we’re bringing the drag, drinks, brunch and chaos with us. Join QWERKY Events every Saturday for one of Brighton’s best [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/bottomless-drag-brunch/2027-01-30/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "sasha",
+      "title": "Sasha",
+      "start": "2027-02-05T19:00:00+00:00",
+      "end": "2027-02-06T00:00:00+00:00",
+      "venue": "Concorde 2",
+      "description": "&lt;p&gt;DJ Sasha plays Concorde 2 on Madeira Drive.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/sasha/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "february",
+      "title": "Sasha",
+      "start": "2027-02-05T19:00:00+00:00",
+      "end": "2027-02-06T00:00:00+00:00",
+      "venue": "Concorde 2",
+      "description": "&lt;p&gt;DJ Sasha plays Concorde 2 on Madeira Drive.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/february/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-02-06",
+      "title": "Bottomless Drag Brunch",
+      "start": "2027-02-06T14:00:00+00:00",
+      "end": "2027-02-06T16:30:00+00:00",
+      "venue": "Legends Hotel",
+      "description": "&lt;p&gt;QWERKY Brunch has a new home at Legends Brighton and we’re bringing the drag, drinks, brunch and chaos with us. Join QWERKY Events every Saturday for one of Brighton’s best [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/bottomless-drag-brunch/2027-02-06/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "seedy-sunday-2027",
+      "title": "Seedy Sunday 2027",
+      "start": "2027-02-07T10:00:00+00:00",
+      "end": "2027-02-07T15:00:00+00:00",
+      "venue": "Brighton Dome &#8211; Corn Exchange",
+      "description": "&lt;p&gt;Seedy Sunday, Brighton &amp; Hove\\'s community seed swap, returns to the Corn Exchange with seed swapping, stalls and talks for gardeners and growers.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/seedy-sunday-2027.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/seedy-sunday-2027/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "love-and-other-terrors",
+      "title": "Love and Other Terrors",
+      "start": "2027-02-09T19:30:00+00:00",
+      "end": "2027-02-09T21:45:00+00:00",
+      "venue": "Theatre Royal Brighton",
+      "description": "&lt;p&gt;Love and Other Terrors plays the Theatre Royal Brighton on New Road.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/love-and-other-terrors.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/love-and-other-terrors/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "dan-and-phil-hard-launch-world-tour-wednesday",
+      "title": "Dan and Phil: Hard Launch World Tour – Wednesday",
+      "start": "2027-02-10T19:30:00+00:00",
+      "end": "2027-02-10T19:30:00+00:00",
+      "venue": "Brighton Dome",
+      "description": "&lt;p&gt;Dan and Phil bring the Hard Launch World Tour to Brighton Dome. Their latest live stage show combines comedy, candid conversation and a celebratory return to performing together following the [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/dan-and-phil-hard-launch-world-tour-wednesday/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "dan-and-phil-hard-launch-world-tour-thursday",
+      "title": "Dan and Phil: Hard Launch World Tour – Thursday",
+      "start": "2027-02-11T19:30:00+00:00",
+      "end": "2027-02-11T19:30:00+00:00",
+      "venue": "Brighton Dome",
+      "description": "&lt;p&gt;Dan and Phil bring the Hard Launch World Tour to Brighton Dome. Their latest live stage show combines comedy, candid conversation and a celebratory return to performing together following the [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/dan-and-phil-hard-launch-world-tour-thursday/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-02-13",
+      "title": "Bottomless Drag Brunch",
+      "start": "2027-02-13T14:00:00+00:00",
+      "end": "2027-02-13T16:30:00+00:00",
+      "venue": "Legends Hotel",
+      "description": "&lt;p&gt;QWERKY Brunch has a new home at Legends Brighton and we’re bringing the drag, drinks, brunch and chaos with us. Join QWERKY Events every Saturday for one of Brighton’s best [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/bottomless-drag-brunch/2027-02-13/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "harry-enfield-and-no-chums",
+      "title": "Harry Enfield and No Chums",
+      "start": "2027-02-15T19:30:00+00:00",
+      "end": "2027-02-15T21:30:00+00:00",
+      "venue": "Brighton Dome &#8211; Concert Hall",
+      "description": "&lt;p&gt;Comedian Harry Enfield appears live at the Brighton Dome Concert Hall, presented by Fane.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/harry-enfield-and-no-chums.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/harry-enfield-and-no-chums/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-02-20",
+      "title": "Bottomless Drag Brunch",
+      "start": "2027-02-20T14:00:00+00:00",
+      "end": "2027-02-20T16:30:00+00:00",
+      "venue": "Legends Hotel",
+      "description": "&lt;p&gt;QWERKY Brunch has a new home at Legends Brighton and we’re bringing the drag, drinks, brunch and chaos with us. Join QWERKY Events every Saturday for one of Brighton’s best [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/bottomless-drag-brunch/2027-02-20/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "the-rachel-parris-songbook",
+      "title": "The Rachel Parris Songbook",
+      "start": "2027-02-20T20:00:00+00:00",
+      "end": "2027-02-20T20:00:00+00:00",
+      "venue": "Brighton Dome &#8211; Studio Theatre",
+      "description": "&lt;p&gt;Rachel Parris brings together favourite musical-comedy songs from the past fifteen years alongside brand-new stand-up. The performance takes place at Brighton Dome and invites audiences to sing along.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/the-rachel-parris-songbook/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "vanessa-williams-live-in-concert",
+      "title": "Vanessa Williams: Live in Concert",
+      "start": "2027-02-24T19:30:00+00:00",
+      "end": "2027-02-24T21:20:00+00:00",
+      "venue": "Theatre Royal Brighton",
+      "description": "&lt;p&gt;Vanessa Williams comes to Theatre Royal Brighton as part of her first full UK concert tour. Accompanied by a live band, the show spans her recording career and stage work, [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-vanessa-williams-live-in-concert.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/vanessa-williams-live-in-concert/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-02-27",
+      "title": "Bottomless Drag Brunch",
+      "start": "2027-02-27T14:00:00+00:00",
+      "end": "2027-02-27T16:30:00+00:00",
+      "venue": "Legends Hotel",
+      "description": "&lt;p&gt;QWERKY Brunch has a new home at Legends Brighton and we’re bringing the drag, drinks, brunch and chaos with us. Join QWERKY Events every Saturday for one of Brighton’s best [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/bottomless-drag-brunch/2027-02-27/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "march",
+      "title": "HENGE",
+      "start": "2027-03-19T18:30:00+00:00",
+      "end": "2027-03-19T22:00:00+00:00",
+      "venue": "Chalk",
+      "description": "&lt;p&gt;HENGE bring their theatrical “Cosmic Dross” to Chalk as part of an extensive world tour. The award-winning Manchester collective fuse rave energy, progressive rock, electronics and science-fiction storytelling into an [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/march/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "may",
+      "title": "BBC Radio 1&#8217;s Big Weekend 2027",
+      "start": "2027-05-28T00:00:00+01:00",
+      "end": "2027-05-30T23:59:59+01:00",
+      "venue": "Preston Park",
+      "description": "&lt;p&gt;BBC Radio 1\\'s Big Weekend, the UK\\'s biggest free ticketed music festival, comes to Preston Park in May 2027.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/may/",
       "source": "Brighton.co.uk"
     }
   ]
