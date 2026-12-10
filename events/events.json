@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:00:49Z",
+  "updated": "2026-12-10T22:43:44Z",
   "source": "https://brighton.co.uk/whats-on/",
   "events": [
     {
@@ -685,14 +685,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "the-christmas-cracker",
+      "id": "2026-12-18",
       "title": "The Christmas Cracker",
       "start": "2026-12-18T14:00:00+00:00",
-      "end": "2026-12-18T14:50:00+00:00",
+      "end": "2026-12-18T16:20:00+00:00",
       "venue": "Theatre Royal Brighton",
-      "description": "&lt;p&gt;A Christmas show for ages 3 to 8 at Theatre Royal Brighton.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;The Christmas Cracker is a festive show for children aged 3 to 8 at Theatre Royal Brighton from Friday 18 to Tuesday 22 December, with several performances each day.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/the-christmas-cracker/",
+      "url": "https://brighton.co.uk/whats-on/the-christmas-cracker/2026-12-18/",
       "source": "Brighton.co.uk"
     },
     {
@@ -795,14 +795,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "the-adventures-of-the-little-red-hen",
-      "title": "The Adventures of the Little Red Hen",
-      "start": "2026-12-20T11:00:00+00:00",
-      "end": "2026-12-20T12:00:00+00:00",
-      "venue": "Brighton Dome &#8211; Corn Exchange",
-      "description": "&lt;p&gt;A family Christmas show for ages 3+ at the Corn Exchange.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/the-adventures-of-the-little-red-hen/",
+      "id": "2026-12-20",
+      "title": "The Christmas Cracker",
+      "start": "2026-12-20T10:00:00+00:00",
+      "end": "2026-12-20T12:30:00+00:00",
+      "venue": "Theatre Royal Brighton",
+      "description": "&lt;p&gt;The Christmas Cracker is a festive show for children aged 3 to 8 at Theatre Royal Brighton from Friday 18 to Tuesday 22 December, with several performances each day.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/the-christmas-cracker/2026-12-20/",
       "source": "Brighton.co.uk"
     },
     {
