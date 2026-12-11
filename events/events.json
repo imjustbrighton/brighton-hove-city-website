@@ -1,60 +1,16 @@
 {
-  "updated": "2026-12-10T22:43:44Z",
+  "updated": "2026-12-11T15:14:33Z",
   "source": "https://brighton.co.uk/whats-on/",
   "events": [
     {
       "id": "december",
-      "title": "A Fairy Tale of Frost and Fire",
-      "start": "2026-11-21T00:00:00+00:00",
-      "end": "2027-01-10T23:59:59+00:00",
-      "venue": "Royal Pavilion &#038; Garden",
-      "description": "&lt;p&gt;A winter exhibition at the Royal Pavilion, free with Pavilion admission.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "title": "The Story Trail Auction",
+      "start": "2026-11-30T18:00:00+00:00",
+      "end": "2026-11-30T23:00:00+00:00",
+      "venue": "The Wing at the Brighton Centre",
+      "description": "&lt;p&gt;After The Story Trail, the 30 large BookBench sculptures will be auctioned to find their permanent homes and raise money for Amaze, the Sussex charity supporting families with disabled children [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-story-trail-auction.jpg",
       "url": "https://brighton.co.uk/whats-on/december/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "a-fairy-tale-of-frost-and-fire",
-      "title": "A Fairy Tale of Frost and Fire",
-      "start": "2026-11-21T00:00:00+00:00",
-      "end": "2027-01-10T23:59:59+00:00",
-      "venue": "Royal Pavilion &#038; Garden",
-      "description": "&lt;p&gt;A winter exhibition at the Royal Pavilion, free with Pavilion admission.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/a-fairy-tale-of-frost-and-fire/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "january",
-      "title": "A Fairy Tale of Frost and Fire",
-      "start": "2026-11-21T00:00:00+00:00",
-      "end": "2027-01-10T23:59:59+00:00",
-      "venue": "Royal Pavilion &#038; Garden",
-      "description": "&lt;p&gt;A winter exhibition at the Royal Pavilion, free with Pavilion admission.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/january/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "santas-grotto-at-dobbies-brighton",
-      "title": "Santa&#8217;s Grotto at Dobbies Brighton",
-      "start": "2026-11-21T10:00:00+00:00",
-      "end": "2026-12-24T17:30:00+00:00",
-      "venue": "Dobbies Garden Centre Brighton",
-      "description": "&lt;p&gt;Visit Santa\\'s grotto at Dobbies garden centre in Brighton.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/santas-grotto-at-dobbies-brighton/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "were-going-on-a-mouse-hunt",
-      "title": "We&#8217;re Going on a Mouse Hunt",
-      "start": "2026-11-24T00:00:00+00:00",
-      "end": "2027-01-21T23:59:59+00:00",
-      "venue": "Brighton Museum &#038; Art Gallery",
-      "description": "&lt;p&gt;A family mouse hunt trail at Brighton Museum &amp; Art Gallery.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/were-going-on-a-mouse-hunt/",
       "source": "Brighton.co.uk"
     },
     {
@@ -193,7 +149,7 @@
       "id": "2026-12-04",
       "title": "One Garden Winter Festival",
       "start": "2026-12-04T12:00:00+00:00",
-      "end": "2026-12-04T19:00:00+00:00",
+      "end": "2026-12-04T17:30:00+00:00",
       "venue": "One Garden Brighton",
       "description": "&lt;p&gt;One Garden Brighton in Stanmer Park holds its Winter Festival over two weekends, 4-6 and 11-13 December, 12pm to 7pm, with local makers, food, live music and seasonal activities. Entry [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
@@ -360,7 +316,7 @@
       "start": "2026-12-09T19:30:00+00:00",
       "end": "2026-12-09T22:00:00+00:00",
       "venue": "The Old Market",
-      "description": "&lt;p&gt;The Gift is a midwinter dining show at The Old Market in Hove, combining performance with a festive feast, from Wednesday 2 to Wednesday 23 December. Ages 16+.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;The Gift is a midwinter dining show at The Old Market in Hove, combining performance with a festive feast, from Wednesday 2 to Wednesday 23 December. Ages 16+. This event [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/the-gift/2026-12-09/",
       "source": "Brighton.co.uk"
@@ -411,6 +367,28 @@
     },
     {
       "id": "2026-12-11",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-11T00:00:00+00:00",
+      "end": "2026-12-11T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-11/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-11",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-11T00:00:00+00:00",
+      "end": "2026-12-11T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-11/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-11",
       "title": "Father Christmas at the Royal Pavilion",
       "start": "2026-12-11T10:00:00+00:00",
       "end": "2026-12-11T17:00:00+00:00",
@@ -424,7 +402,7 @@
       "id": "2026-12-11",
       "title": "One Garden Winter Festival",
       "start": "2026-12-11T12:00:00+00:00",
-      "end": "2026-12-11T19:00:00+00:00",
+      "end": "2026-12-11T17:30:00+00:00",
       "venue": "One Garden Brighton",
       "description": "&lt;p&gt;One Garden Brighton in Stanmer Park holds its Winter Festival over two weekends, 4-6 and 11-13 December, 12pm to 7pm, with local makers, food, live music and seasonal activities. Entry [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
@@ -455,6 +433,17 @@
     },
     {
       "id": "2026-12-12",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-12T00:00:00+00:00",
+      "end": "2026-12-12T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-12/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-12",
       "title": "Artists Open Houses Winter Festival",
       "start": "2026-12-12T00:00:00+00:00",
       "end": "2026-12-13T23:59:59+00:00",
@@ -462,6 +451,17 @@
       "description": "&lt;p&gt;The Artists Open Houses Winter festival runs over three weekends, 28-29 November, 5-6 December and 12-13 December, with artists and makers opening their homes and studios across Brighton &amp; Hove. [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/artists-open-houses-winter-festival/2026-12-12/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-12",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-12T00:00:00+00:00",
+      "end": "2026-12-12T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-12/",
       "source": "Brighton.co.uk"
     },
     {
@@ -488,13 +488,13 @@
     },
     {
       "id": "2026-12-12",
-      "title": "Brighton&#8217;s Festive Makers Market",
-      "start": "2026-12-12T10:30:00+00:00",
-      "end": "2026-12-12T16:30:00+00:00",
-      "venue": "Wagner Hall",
-      "description": "&lt;p&gt;Buzzing Christmas Makers Fair in the heart of Brighton with 70 exhibitors, inside &amp; out, mulled wine &amp; festive bar -free entry!&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/outside-gazebos.jpg",
-      "url": "https://brighton.co.uk/whats-on/festive-makers-market/2026-12-12/",
+      "title": "Santa&#8217;s Grotto at Dobbies Brighton",
+      "start": "2026-12-12T10:00:00+00:00",
+      "end": "2026-12-12T17:30:00+00:00",
+      "venue": "Dobbies Garden Centre Brighton",
+      "description": "&lt;p&gt;Santa\\'s grotto is open at Dobbies Brighton on Warren Road from 21 November to 24 December. Book a time slot online.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santas-grotto-at-dobbies-brighton/2026-12-12/",
       "source": "Brighton.co.uk"
     },
     {
@@ -506,6 +506,28 @@
       "description": "&lt;p&gt;Brighton Ska Train\\'s Christmas party at the Volks with The Specials\\' Jerry Dammers.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/events/brighton-ska-trains-xmas-bash-with-jerry-dammers/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-13",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-13T00:00:00+00:00",
+      "end": "2026-12-13T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-13/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-13",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-13T00:00:00+00:00",
+      "end": "2026-12-13T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-13/",
       "source": "Brighton.co.uk"
     },
     {
@@ -532,13 +554,35 @@
     },
     {
       "id": "2026-12-13",
-      "title": "Brighton&#8217;s Festive Makers Market",
-      "start": "2026-12-13T10:30:00+00:00",
-      "end": "2026-12-13T16:30:00+00:00",
-      "venue": "Wagner Hall",
-      "description": "&lt;p&gt;Buzzing Christmas Makers Fair in the heart of Brighton with 70 exhibitors, inside &amp; out, mulled wine &amp; festive bar -free entry!&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/outside-gazebos.jpg",
-      "url": "https://brighton.co.uk/whats-on/festive-makers-market/2026-12-13/",
+      "title": "Santa&#8217;s Grotto at Dobbies Brighton",
+      "start": "2026-12-13T10:00:00+00:00",
+      "end": "2026-12-13T17:30:00+00:00",
+      "venue": "Dobbies Garden Centre Brighton",
+      "description": "&lt;p&gt;Santa\\'s grotto is open at Dobbies Brighton on Warren Road from 21 November to 24 December. Book a time slot online.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santas-grotto-at-dobbies-brighton/2026-12-13/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-14",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-14T00:00:00+00:00",
+      "end": "2026-12-14T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-14/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-14",
+      "title": "Santa&#8217;s Grotto at Dobbies Brighton",
+      "start": "2026-12-14T10:00:00+00:00",
+      "end": "2026-12-14T17:30:00+00:00",
+      "venue": "Dobbies Garden Centre Brighton",
+      "description": "&lt;p&gt;Santa\\'s grotto is open at Dobbies Brighton on Warren Road from 21 November to 24 December. Book a time slot online.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santas-grotto-at-dobbies-brighton/2026-12-14/",
       "source": "Brighton.co.uk"
     },
     {
@@ -564,14 +608,69 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-14",
-      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
-      "start": "2026-12-14T17:00:00+00:00",
-      "end": "2026-12-14T20:30:00+00:00",
-      "venue": "Various locations across Brighton &#038; Hove",
-      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
+      "id": "2026-12-15",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-15T00:00:00+00:00",
+      "end": "2026-12-15T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-15/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "the-biba-look-photography-and-fashion",
+      "title": "The Biba Look: Photography and Fashion",
+      "start": "2026-12-15T00:00:00+00:00",
+      "end": "2026-12-15T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;The Biba Look shows original photographs from Barbara Hulanicki\\'s archive, many never seen in public, and how Biba reached its customers through catalogues shot by photographers including Helmut Newton and [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/the-biba-look-photography-and-fashion/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "where-are-all-the-lesbians",
+      "title": "Where are all the Lesbians?",
+      "start": "2026-12-15T00:00:00+00:00",
+      "end": "2026-12-15T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Where are all the Lesbians? brings together objects from Brighton &amp; Hove Museums\\' collections that tell lesbian histories often missing from displays, alongside artists\\' responses. It was created by researcher [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/where-are-all-the-lesbians/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-15",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-15T00:00:00+00:00",
+      "end": "2026-12-15T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-15/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-15",
+      "title": "Santa&#8217;s Grotto at Dobbies Brighton",
+      "start": "2026-12-15T10:00:00+00:00",
+      "end": "2026-12-15T17:30:00+00:00",
+      "venue": "Dobbies Garden Centre Brighton",
+      "description": "&lt;p&gt;Santa\\'s grotto is open at Dobbies Brighton on Warren Road from 21 November to 24 December. Book a time slot online.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-14/",
+      "url": "https://brighton.co.uk/whats-on/santas-grotto-at-dobbies-brighton/2026-12-15/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-15",
+      "title": "The Whispering Woods at Brighton Marina",
+      "start": "2026-12-15T10:00:00+00:00",
+      "end": "2026-12-15T14:00:00+00:00",
+      "venue": "Brighton Marina",
+      "description": "&lt;p&gt;Step into The Whispering Woods, a new indoor Christmas woodland created by local not-for-profit arts organisation Artpod at Brighton Marina. Follow the illuminated trail past giant crows and songbirds, help [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/the-whispering-woods-at-brighton-marina/2026-12-15/",
       "source": "Brighton.co.uk"
     },
     {
@@ -586,25 +685,25 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2",
-      "title": "Christmas Regency Cream Teas",
-      "start": "2026-12-15T16:00:00+00:00",
-      "end": "2026-12-15T17:30:00+00:00",
+      "id": "2026-12-16",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-16T00:00:00+00:00",
+      "end": "2026-12-16T23:59:59+00:00",
       "venue": "Royal Pavilion &#038; Garden",
-      "description": "&lt;p&gt;Enjoy a Christmas Regency cream tea in the King William IV Room at the Royal Pavilion on Tuesday 15 and Tuesday 22 December, with sittings at 2pm and 4pm. Tickets [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/christmas-regency-cream-teas/2026-12-15/2/",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-16/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-15",
-      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
-      "start": "2026-12-15T17:00:00+00:00",
-      "end": "2026-12-15T20:30:00+00:00",
-      "venue": "Various locations across Brighton &#038; Hove",
-      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-15/",
+      "id": "2026-12-16",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-16T00:00:00+00:00",
+      "end": "2026-12-16T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-16/",
       "source": "Brighton.co.uk"
     },
     {
@@ -642,6 +741,28 @@
     },
     {
       "id": "2026-12-17",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-17T00:00:00+00:00",
+      "end": "2026-12-17T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-17/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-17",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-17T00:00:00+00:00",
+      "end": "2026-12-17T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-17/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-17",
       "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
       "start": "2026-12-17T17:00:00+00:00",
       "end": "2026-12-17T20:30:00+00:00",
@@ -663,14 +784,36 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-17",
-      "title": "The Gift",
-      "start": "2026-12-17T19:30:00+00:00",
+      "id": "christmas-karaoke-in-aid-of-ymca-brighton",
+      "title": "Christmas Karaoke in aid of YMCA Brighton",
+      "start": "2026-12-17T19:00:00+00:00",
       "end": "2026-12-17T22:00:00+00:00",
-      "venue": "The Old Market",
-      "description": "&lt;p&gt;The Gift is a midwinter dining show at The Old Market in Hove, combining performance with a festive feast, from Wednesday 2 to Wednesday 23 December. Ages 16+.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/the-gift/2026-12-17/",
+      "venue": "Daltons",
+      "description": "&lt;p&gt;A festive karaoke night at Daltons on the seafront, with all ticket money going to YMCA Brighton.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/events/christmas-karaoke-in-aid-of-ymca-brighton/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-18",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-18T00:00:00+00:00",
+      "end": "2026-12-18T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-18/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-18",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-18T00:00:00+00:00",
+      "end": "2026-12-18T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-18/",
       "source": "Brighton.co.uk"
     },
     {
@@ -686,6 +829,17 @@
     },
     {
       "id": "2026-12-18",
+      "title": "Santa&#8217;s Grotto at Dobbies Brighton",
+      "start": "2026-12-18T10:00:00+00:00",
+      "end": "2026-12-18T17:30:00+00:00",
+      "venue": "Dobbies Garden Centre Brighton",
+      "description": "&lt;p&gt;Santa\\'s grotto is open at Dobbies Brighton on Warren Road from 21 November to 24 December. Book a time slot online.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santas-grotto-at-dobbies-brighton/2026-12-18/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-18",
       "title": "The Christmas Cracker",
       "start": "2026-12-18T14:00:00+00:00",
       "end": "2026-12-18T16:20:00+00:00",
@@ -693,17 +847,6 @@
       "description": "&lt;p&gt;The Christmas Cracker is a festive show for children aged 3 to 8 at Theatre Royal Brighton from Friday 18 to Tuesday 22 December, with several performances each day.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/the-christmas-cracker/2026-12-18/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "2026-12-18",
-      "title": "Santa Bus Brighton 2026: Dates, Route &#038; Live Tracker",
-      "start": "2026-12-18T17:00:00+00:00",
-      "end": "2026-12-18T20:30:00+00:00",
-      "venue": "Various locations across Brighton &#038; Hove",
-      "description": "&lt;p&gt;Santa is back on board his specially decorated bus, touring a different Brighton &amp; Hove neighbourhood each evening until 23 December. Come out, give Santa a wave and donate to [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/santa-bus/2026-12-18/",
       "source": "Brighton.co.uk"
     },
     {
@@ -719,6 +862,28 @@
     },
     {
       "id": "2026-12-19",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-19T00:00:00+00:00",
+      "end": "2026-12-19T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-19/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-19",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-19T00:00:00+00:00",
+      "end": "2026-12-19T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-19/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-19",
       "title": "Breakfast with Elves at The Ivy in the Lanes",
       "start": "2026-12-19T09:00:00+00:00",
       "end": "2026-12-19T11:45:00+00:00",
@@ -729,14 +894,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "father-christmas-at-preston-manor",
+      "id": "2026-12-19",
       "title": "Father Christmas at Preston Manor",
       "start": "2026-12-19T10:00:00+00:00",
       "end": "2026-12-19T17:00:00+00:00",
       "venue": "Preston Manor",
-      "description": "&lt;p&gt;A traditional Father Christmas visit at Preston Manor.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;Meet a traditional Father Christmas at Preston Manor from Saturday 19 to Thursday 24 December, 10am to 5pm (until 2.30pm on Christmas Eve). This event is now sold out&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/father-christmas-at-preston-manor/",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-preston-manor/2026-12-19/",
       "source": "Brighton.co.uk"
     },
     {
@@ -774,6 +939,28 @@
     },
     {
       "id": "2026-12-20",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-20T00:00:00+00:00",
+      "end": "2026-12-20T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-20/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-20",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-20T00:00:00+00:00",
+      "end": "2026-12-20T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-20/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-20",
       "title": "Breakfast with Elves at The Ivy in the Lanes",
       "start": "2026-12-20T09:00:00+00:00",
       "end": "2026-12-20T11:45:00+00:00",
@@ -806,6 +993,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2026-12-21",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2026-12-21T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-21/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "burning-the-clocks",
       "title": "Burning the Clocks &#8211; Cancelled",
       "start": "2026-12-21T00:00:00+00:00",
@@ -817,14 +1015,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "santa-express",
+      "id": "2026-12-21",
       "title": "Santa Express",
       "start": "2026-12-21T09:20:00+00:00",
       "end": "2026-12-21T16:00:00+00:00",
       "venue": "Volk&#8217;s Electric Railway",
-      "description": "&lt;p&gt;Ride Volk\\'s Electric Railway with Santa and his elves.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;The Santa Express runs on Volk\\'s Electric Railway from Aquarium Station on Madeira Drive from Monday 21 to Wednesday 23 December. For children aged 2 to 10; booking required. This [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/santa-express/",
+      "url": "https://brighton.co.uk/whats-on/santa-express/2026-12-21/",
       "source": "Brighton.co.uk"
     },
     {
@@ -840,6 +1038,28 @@
     },
     {
       "id": "2026-12-22",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-22T00:00:00+00:00",
+      "end": "2026-12-22T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-22/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-22",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-22T00:00:00+00:00",
+      "end": "2026-12-22T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-22/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-22",
       "title": "Breakfast with Elves at The Ivy in the Lanes",
       "start": "2026-12-22T09:00:00+00:00",
       "end": "2026-12-22T11:45:00+00:00",
@@ -847,6 +1067,17 @@
       "description": "&lt;p&gt;The Ivy\\'s mischievous elves return for festive family breakfasts at The Ivy in the Lanes on 5, 6, 12, 13, 19, 20, 22 and 23 December, with tables bookable between [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/event-breakfast-with-elves-at-the-ivy-in-the-lanes.jpg",
       "url": "https://brighton.co.uk/whats-on/breakfast-with-elves-at-the-ivy-in-the-lanes/2026-12-22/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-22",
+      "title": "Santa Express",
+      "start": "2026-12-22T09:20:00+00:00",
+      "end": "2026-12-22T16:00:00+00:00",
+      "venue": "Volk&#8217;s Electric Railway",
+      "description": "&lt;p&gt;The Santa Express runs on Volk\\'s Electric Railway from Aquarium Station on Madeira Drive from Monday 21 to Wednesday 23 December. For children aged 2 to 10; booking required. This [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-express/2026-12-22/",
       "source": "Brighton.co.uk"
     },
     {
@@ -861,14 +1092,25 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-22",
-      "title": "Santa in the Sky",
-      "start": "2026-12-22T11:00:00+00:00",
-      "end": "2026-12-22T13:00:00+00:00",
-      "venue": "Brighton i360",
-      "description": "&lt;p&gt;Santa in the Sky takes families up Brighton i360 with Santa on 12, 13 and 19 to 24 December. Flights are at 11.30am and 12.30pm on Saturdays and 11am and [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/santa-in-the-sky/2026-12-22/",
+      "id": "2026-12-23",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-23T00:00:00+00:00",
+      "end": "2026-12-23T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-23/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-23",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-23T00:00:00+00:00",
+      "end": "2026-12-23T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-23/",
       "source": "Brighton.co.uk"
     },
     {
@@ -884,6 +1126,17 @@
     },
     {
       "id": "2026-12-23",
+      "title": "Santa Express",
+      "start": "2026-12-23T09:20:00+00:00",
+      "end": "2026-12-23T16:00:00+00:00",
+      "venue": "Volk&#8217;s Electric Railway",
+      "description": "&lt;p&gt;The Santa Express runs on Volk\\'s Electric Railway from Aquarium Station on Madeira Drive from Monday 21 to Wednesday 23 December. For children aged 2 to 10; booking required. This [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santa-express/2026-12-23/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-23",
       "title": "Father Christmas at the Royal Pavilion",
       "start": "2026-12-23T10:00:00+00:00",
       "end": "2026-12-23T17:00:00+00:00",
@@ -894,14 +1147,36 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-23",
-      "title": "Santa in the Sky",
-      "start": "2026-12-23T11:00:00+00:00",
-      "end": "2026-12-23T13:00:00+00:00",
-      "venue": "Brighton i360",
-      "description": "&lt;p&gt;Santa in the Sky takes families up Brighton i360 with Santa on 12, 13 and 19 to 24 December. Flights are at 11.30am and 12.30pm on Saturdays and 11am and [&hellip;]&lt;/p&gt;\\n",
+      "id": "2026-12-24",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-24T00:00:00+00:00",
+      "end": "2026-12-24T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-24/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-24",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-24T00:00:00+00:00",
+      "end": "2026-12-24T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-24/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-24",
+      "title": "Father Christmas at Preston Manor",
+      "start": "2026-12-24T10:00:00+00:00",
+      "end": "2026-12-24T14:30:00+00:00",
+      "venue": "Preston Manor",
+      "description": "&lt;p&gt;Meet a traditional Father Christmas at Preston Manor from Saturday 19 to Thursday 24 December, 10am to 5pm (until 2.30pm on Christmas Eve). This event is now sold out&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/santa-in-the-sky/2026-12-23/",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-preston-manor/2026-12-24/",
       "source": "Brighton.co.uk"
     },
     {
@@ -917,24 +1192,24 @@
     },
     {
       "id": "2026-12-24",
-      "title": "Santa in the Sky",
-      "start": "2026-12-24T11:00:00+00:00",
-      "end": "2026-12-24T13:00:00+00:00",
-      "venue": "Brighton i360",
-      "description": "&lt;p&gt;Santa in the Sky takes families up Brighton i360 with Santa on 12, 13 and 19 to 24 December. Flights are at 11.30am and 12.30pm on Saturdays and 11am and [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/santa-in-the-sky/2026-12-24/",
+      "title": "Santa&#8217;s Grotto at Dobbies Brighton",
+      "start": "2026-12-24T10:00:00+00:00",
+      "end": "2026-12-24T17:30:00+00:00",
+      "venue": "Dobbies Garden Centre Brighton",
+      "description": "&lt;p&gt;Santa\\'s grotto is open at Dobbies Brighton on Warren Road from 21 November to 24 December. Book a time slot online.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/santas-grotto-at-dobbies-brighton/2026-12-24/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "elvis-christmas-eve-with-mark-a-wright",
-      "title": "Elvis Christmas Eve with Mark A. Wright",
-      "start": "2026-12-24T20:00:00+00:00",
-      "end": "2026-12-24T20:00:00+00:00",
-      "venue": "Hove Park Tavern",
-      "description": "&lt;p&gt;Elvis tribute act Mark A. Wright plays Christmas Eve at Hove Park Tavern.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-at-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/elvis-christmas-eve-with-mark-a-wright/",
+      "id": "2026-12-26",
+      "title": "Aladdin: Brighton&#8217;s Family Pantomime",
+      "start": "2026-12-26T14:00:00+00:00",
+      "end": "2026-12-26T16:00:00+00:00",
+      "venue": "DoubleTree by Hilton Brighton Metropole",
+      "description": "&lt;p&gt;Brighton\\'s Biggest Family Panto proudly presents Aladdin 2026 Our family panto returns to Brighton in December 2026, with a magically spectacular production of Aladdin! Join us at the DoubleTree by [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/aladdin-brightons-family-pantomime/2026-12-26/",
       "source": "Brighton.co.uk"
     },
     {
@@ -949,17 +1224,6 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "aladdin-brightons-family-pantomime",
-      "title": "Aladdin: Brighton&#8217;s Family Pantomime",
-      "start": "2026-12-26T14:00:00+00:00",
-      "end": "2026-12-26T16:00:00+00:00",
-      "venue": "DoubleTree by Hilton Brighton Metropole",
-      "description": "&lt;p&gt;Brighton\\'s Biggest Family Panto proudly presents Aladdin 2026 Our family panto returns to Brighton in December 2026, with a magically spectacular production of Aladdin! Join us at the DoubleTree by [&hellip;]&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/aladdin-brightons-family-pantomime/",
-      "source": "Brighton.co.uk"
-    },
-    {
       "id": "2026-12-26",
       "title": "Legally Blonde",
       "start": "2026-12-26T19:30:00+00:00",
@@ -968,6 +1232,50 @@
       "description": "&lt;p&gt;Legally Blonde the musical comes to Theatre Royal Brighton for the festive season, from Tuesday 15 December 2026 to Saturday 2 January 2027, including New Year\\'s Eve, with evening and [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/legally-blonde/2026-12-26/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-27",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-27T00:00:00+00:00",
+      "end": "2026-12-27T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-27/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-27",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-27T00:00:00+00:00",
+      "end": "2026-12-27T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-27/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "1",
+      "title": "Aladdin: Brighton&#8217;s Family Pantomime",
+      "start": "2026-12-27T10:30:00+00:00",
+      "end": "2026-12-27T12:30:00+00:00",
+      "venue": "DoubleTree by Hilton Brighton Metropole",
+      "description": "&lt;p&gt;Brighton\\'s Biggest Family Panto proudly presents Aladdin 2026 Our family panto returns to Brighton in December 2026, with a magically spectacular production of Aladdin! Join us at the DoubleTree by [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/aladdin-brightons-family-pantomime/2026-12-27/1/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "1",
+      "title": "Giant Bubble Show with Samsam Bubbleman! 2026 Show",
+      "start": "2026-12-27T11:00:00+00:00",
+      "end": "2026-12-27T12:00:00+00:00",
+      "venue": "Ironworks Studios",
+      "description": "&lt;p&gt;Get ready to be BLOWN AWAY by 12 x Guinness Record breaker, Samsam Bubbleman - the world\\'s leading &quot;Bubbleologist&quot; and his incredible GIANT BUBBLE SHOW! SQUARE bubbles, Bubble Vortexes, Caterpillar [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/giant-bubble-show-with-samsam-bubbleman-2026-show/2026-12-27/1/",
       "source": "Brighton.co.uk"
     },
     {
@@ -982,14 +1290,36 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-27",
-      "title": "Legally Blonde",
-      "start": "2026-12-27T19:30:00+00:00",
-      "end": "2026-12-27T21:50:00+00:00",
-      "venue": "Theatre Royal Brighton",
-      "description": "&lt;p&gt;Legally Blonde the musical comes to Theatre Royal Brighton for the festive season, from Tuesday 15 December 2026 to Saturday 2 January 2027, including New Year\\'s Eve, with evening and [&hellip;]&lt;/p&gt;\\n",
+      "id": "2026-12-28",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-28T00:00:00+00:00",
+      "end": "2026-12-28T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/legally-blonde/2026-12-27/",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-28/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "january",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-28T00:00:00+00:00",
+      "end": "2026-12-28T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/january/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-28",
+      "title": "Aladdin: Brighton&#8217;s Family Pantomime",
+      "start": "2026-12-28T14:00:00+00:00",
+      "end": "2026-12-28T16:00:00+00:00",
+      "venue": "DoubleTree by Hilton Brighton Metropole",
+      "description": "&lt;p&gt;Brighton\\'s Biggest Family Panto proudly presents Aladdin 2026 Our family panto returns to Brighton in December 2026, with a magically spectacular production of Aladdin! Join us at the DoubleTree by [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/aladdin-brightons-family-pantomime/2026-12-28/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1005,6 +1335,39 @@
     },
     {
       "id": "2026-12-29",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-29T00:00:00+00:00",
+      "end": "2026-12-29T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-29/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-29",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-29T00:00:00+00:00",
+      "end": "2026-12-29T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-29/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-29",
+      "title": "Aladdin: Brighton&#8217;s Family Pantomime",
+      "start": "2026-12-29T14:00:00+00:00",
+      "end": "2026-12-29T16:00:00+00:00",
+      "venue": "DoubleTree by Hilton Brighton Metropole",
+      "description": "&lt;p&gt;Brighton\\'s Biggest Family Panto proudly presents Aladdin 2026 Our family panto returns to Brighton in December 2026, with a magically spectacular production of Aladdin! Join us at the DoubleTree by [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/aladdin-brightons-family-pantomime/2026-12-29/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-29",
       "title": "Legally Blonde",
       "start": "2026-12-29T19:30:00+00:00",
       "end": "2026-12-29T21:50:00+00:00",
@@ -1012,6 +1375,39 @@
       "description": "&lt;p&gt;Legally Blonde the musical comes to Theatre Royal Brighton for the festive season, from Tuesday 15 December 2026 to Saturday 2 January 2027, including New Year\\'s Eve, with evening and [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/legally-blonde/2026-12-29/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-30",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-30T00:00:00+00:00",
+      "end": "2026-12-30T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-30/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-30",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-30T00:00:00+00:00",
+      "end": "2026-12-30T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-30/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-30",
+      "title": "Aladdin: Brighton&#8217;s Family Pantomime",
+      "start": "2026-12-30T14:00:00+00:00",
+      "end": "2026-12-30T16:00:00+00:00",
+      "venue": "DoubleTree by Hilton Brighton Metropole",
+      "description": "&lt;p&gt;Brighton\\'s Biggest Family Panto proudly presents Aladdin 2026 Our family panto returns to Brighton in December 2026, with a magically spectacular production of Aladdin! Join us at the DoubleTree by [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/aladdin-brightons-family-pantomime/2026-12-30/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1026,23 +1422,34 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "2026-12-30",
-      "title": "Cool-Aid Comedy",
-      "start": "2026-12-30T20:00:00+00:00",
-      "end": "2026-12-30T22:00:00+00:00",
-      "venue": "Caroline of Brunswick",
-      "description": "&lt;p&gt;Cool-Aid Comedy is a free stand-up night every Wednesday at the Caroline of Brunswick on Ditchling Road. Entry is from 7.30pm and comedy starts at 8pm; reserving a seat is [&hellip;]&lt;/p&gt;\\n",
+      "id": "2026-12-31",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2026-12-31T00:00:00+00:00",
+      "end": "2026-12-31T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/cool-aid-comedy/2026-12-30/",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2026-12-31/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-31",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2026-12-31T00:00:00+00:00",
+      "end": "2026-12-31T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2026-12-31/",
       "source": "Brighton.co.uk"
     },
     {
       "id": "nye-family-daytime-disco",
       "title": "NYE Family Daytime Disco",
-      "start": "2026-12-31T13:45:00+00:00",
+      "start": "2026-12-31T14:00:00+00:00",
       "end": "2026-12-31T16:00:00+00:00",
       "venue": "The Brunswick",
-      "description": "&lt;p&gt;A New Year\\'s Eve daytime disco for families at The Brunswick.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;A family daytime disco at The Brunswick, Holland Road, Hove, on New Year\\'s Eve, 1.45pm to 4pm. This event is now sold out.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/nye-family-daytime-disco/",
       "source": "Brighton.co.uk"
@@ -1056,6 +1463,28 @@
       "description": "&lt;p&gt;Ring in 2027 at CROSSBAR, Brighton\\'s women\\'s sports bar, with drink specials and a free shot at midnight.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/nye-party-at-crossbar/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "forge-comedy-club-new-years-eve-special",
+      "title": "Forge Comedy Club New Year&#8217;s Eve Special",
+      "start": "2026-12-31T20:00:00+00:00",
+      "end": "2026-12-31T23:00:00+00:00",
+      "venue": "Ironworks Studios",
+      "description": "&lt;p&gt;See in the New Year with a comedy show at The Forge, hosted by MC Stephen Grant.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/forge-comedy-club-new-years-eve-special/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "cabarave-one-last-dance-at-stanmer-house",
+      "title": "CABARAVE: One Last Dance at Stanmer House",
+      "start": "2026-12-31T21:00:00+00:00",
+      "end": "2027-01-01T03:00:00+00:00",
+      "venue": "Stanmer House",
+      "description": "&lt;p&gt;Cabarave takes over Stanmer House for one last New Year\\'s Eve party, with two music and cabaret stages.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/cabarave-one-last-dance-at-stanmer-house/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1097,9 +1526,31 @@
       "start": "2027-01-01T20:00:00+00:00",
       "end": "2027-01-02T02:00:00+00:00",
       "venue": "Ironworks Studios",
-      "description": "&lt;p&gt;Positive Sounds\\' New Year\\'s Day party at Ironworks Studios.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;Positive Sounds hosts a New Year\\'s Day party at Ironworks Studios on Cheapside. This event is now sold out&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/positive-sounds-nyd/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-02",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2027-01-02T00:00:00+00:00",
+      "end": "2027-01-02T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2027-01-02/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-02",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-02T00:00:00+00:00",
+      "end": "2027-01-02T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-02/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1125,36 +1576,234 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "shen-yun",
+      "id": "2027-01-03",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-03T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2027-01-03/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-03",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-03T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-03/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-03",
       "title": "Shen Yun",
       "start": "2027-01-03T17:00:00+00:00",
       "end": "2027-01-03T19:30:00+00:00",
       "venue": "Brighton Centre",
-      "description": "&lt;p&gt;Shen Yun brings classical Chinese dance and a live orchestra to the Brighton Centre for three days.&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;Shen Yun brings classical Chinese dance, a live East-West orchestra and animated backdrops to the Brighton Centre for four performances: Sunday 3 January 2027 at 5pm, Monday 4 January at [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/shen-yun/",
+      "url": "https://brighton.co.uk/whats-on/shen-yun/2027-01-03/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "crossroads-creatives-company",
+      "id": "2027-01-04",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2027-01-04T00:00:00+00:00",
+      "end": "2027-01-04T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2027-01-04/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "1",
+      "title": "Shen Yun",
+      "start": "2027-01-04T13:00:00+00:00",
+      "end": "2027-01-04T15:30:00+00:00",
+      "venue": "Brighton Centre",
+      "description": "&lt;p&gt;Shen Yun brings classical Chinese dance, a live East-West orchestra and animated backdrops to the Brighton Centre for four performances: Sunday 3 January 2027 at 5pm, Monday 4 January at [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/shen-yun/2027-01-04/1/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2",
+      "title": "Shen Yun",
+      "start": "2027-01-04T18:00:00+00:00",
+      "end": "2027-01-04T20:30:00+00:00",
+      "venue": "Brighton Centre",
+      "description": "&lt;p&gt;Shen Yun brings classical Chinese dance, a live East-West orchestra and animated backdrops to the Brighton Centre for four performances: Sunday 3 January 2027 at 5pm, Monday 4 January at [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/shen-yun/2027-01-04/2/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-04",
       "title": "Crossroads Creatives Company",
       "start": "2027-01-04T18:30:00+00:00",
       "end": "2027-01-04T19:30:00+00:00",
       "venue": "Brighthelm Centre",
       "description": "&lt;p&gt;Crossroads Creatives Company is a weekly community theatre group from Crossroads Theatre CIC, a Brighton non-profit that aims to tackle loneliness and open up the arts. Sessions run on Monday [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/event-crossroads-creatives-company.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/crossroads-creatives-company/",
+      "url": "https://brighton.co.uk/whats-on/crossroads-creatives-company/2027-01-04/",
       "source": "Brighton.co.uk"
     },
     {
-      "id": "candlelight-disney-journeys",
+      "id": "2027-01-05",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2027-01-05T00:00:00+00:00",
+      "end": "2027-01-05T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2027-01-05/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-05",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-05T00:00:00+00:00",
+      "end": "2027-01-05T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-05/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-05",
+      "title": "Shen Yun",
+      "start": "2027-01-05T13:00:00+00:00",
+      "end": "2027-01-05T15:30:00+00:00",
+      "venue": "Brighton Centre",
+      "description": "&lt;p&gt;Shen Yun brings classical Chinese dance, a live East-West orchestra and animated backdrops to the Brighton Centre for four performances: Sunday 3 January 2027 at 5pm, Monday 4 January at [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/shen-yun/2027-01-05/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-05",
+      "title": "Hammer &amp; Tongue Poetry Slam",
+      "start": "2027-01-05T19:00:00+00:00",
+      "end": "2027-01-05T22:30:00+00:00",
+      "venue": "The Walrus",
+      "description": "&lt;p&gt;Brighton\\'s longest running spoken word night, featuring headline performances and our legendary poetry slam Join us for a night of exhilarating spoken word poetry, with headline acts and our iconic [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/hammer-tongue-poetry-slam/2027-01-05/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-06",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2027-01-06T00:00:00+00:00",
+      "end": "2027-01-06T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2027-01-06/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-06",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-06T00:00:00+00:00",
+      "end": "2027-01-06T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-06/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-07",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2027-01-07T00:00:00+00:00",
+      "end": "2027-01-07T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2027-01-07/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-07",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-07T00:00:00+00:00",
+      "end": "2027-01-07T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-07/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-08",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2027-01-08T00:00:00+00:00",
+      "end": "2027-01-08T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2027-01-08/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-08",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-08T00:00:00+00:00",
+      "end": "2027-01-08T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-08/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-08",
       "title": "Candlelight: Disney Journeys",
       "start": "2027-01-08T19:00:00+00:00",
       "end": "2027-01-08T20:00:00+00:00",
       "venue": "Royal Pavilion &#038; Garden",
       "description": "&lt;p&gt;A candlelit concert of Disney songs from around the world at the Royal Pavilion on Friday 8 and Saturday 30 January 2027 at 7pm. Each concert lasts about 60 minutes; [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/event-candlelight-disney-journeys.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/candlelight-disney-journeys/",
+      "url": "https://brighton.co.uk/whats-on/candlelight-disney-journeys/2027-01-08/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "the-voice-project-choir-free-taster-session",
+      "title": "The Voice Project Choir: Free Taster Session",
+      "start": "2027-01-08T19:00:00+00:00",
+      "end": "2027-01-08T21:00:00+00:00",
+      "venue": "St George&#8217;s Church",
+      "description": "&lt;p&gt;Try singing with The Voice Project Choir at a free taster ahead of its Brighton show Diving Dream.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/the-voice-project-choir-free-taster-session/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-09",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2027-01-09T00:00:00+00:00",
+      "end": "2027-01-09T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2027-01-09/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-09",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-09T00:00:00+00:00",
+      "end": "2027-01-09T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-09/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1169,6 +1818,61 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2027-01-10",
+      "title": "A Fairy Tale of Frost and Fire",
+      "start": "2027-01-10T00:00:00+00:00",
+      "end": "2027-01-10T23:59:59+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A Fairy Tale of Frost and Fire is the Royal Pavilion\\'s winter exhibition, running from 21 November 2026 to 10 January 2027. Entry is included with Royal Pavilion admission; visit [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/a-fairy-tale-of-frost-and-fire/2027-01-10/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-10",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-10T00:00:00+00:00",
+      "end": "2027-01-10T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-10/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-11",
+      "title": "Crossroads Creatives Company",
+      "start": "2027-01-11T18:30:00+00:00",
+      "end": "2027-01-11T19:30:00+00:00",
+      "venue": "Brighthelm Centre",
+      "description": "&lt;p&gt;Crossroads Creatives Company is a weekly community theatre group from Crossroads Theatre CIC, a Brighton non-profit that aims to tackle loneliness and open up the arts. Sessions run on Monday [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-crossroads-creatives-company.jpg",
+      "url": "https://brighton.co.uk/whats-on/crossroads-creatives-company/2027-01-11/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-12",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-12T00:00:00+00:00",
+      "end": "2027-01-12T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-12/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-13",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-13T00:00:00+00:00",
+      "end": "2027-01-13T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-13/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "its-a-beautiful-noise",
       "title": "It&#8217;s A Beautiful Noise",
       "start": "2027-01-13T19:30:00+00:00",
@@ -1177,6 +1881,39 @@
       "description": "&lt;p&gt;A Neil Diamond tribute spectacular with Fisher Stevens at Theatre Royal Brighton.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/its-a-beautiful-noise/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-14",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-14T00:00:00+00:00",
+      "end": "2027-01-14T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-14/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-15",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-15T00:00:00+00:00",
+      "end": "2027-01-15T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-15/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-16",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-16T00:00:00+00:00",
+      "end": "2027-01-16T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-16/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1202,6 +1939,72 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2027-01-17",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-17T00:00:00+00:00",
+      "end": "2027-01-17T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-17/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-18",
+      "title": "Crossroads Creatives Company",
+      "start": "2027-01-18T18:30:00+00:00",
+      "end": "2027-01-18T19:30:00+00:00",
+      "venue": "Brighthelm Centre",
+      "description": "&lt;p&gt;Crossroads Creatives Company is a weekly community theatre group from Crossroads Theatre CIC, a Brighton non-profit that aims to tackle loneliness and open up the arts. Sessions run on Monday [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-crossroads-creatives-company.jpg",
+      "url": "https://brighton.co.uk/whats-on/crossroads-creatives-company/2027-01-18/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-19",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-19T00:00:00+00:00",
+      "end": "2027-01-19T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-19/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-20",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-20T00:00:00+00:00",
+      "end": "2027-01-20T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-20/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-21",
+      "title": "We&#8217;re Going on a Mouse Hunt",
+      "start": "2027-01-21T00:00:00+00:00",
+      "end": "2027-01-21T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;Families can go on a mouse hunt around Brighton Museum &amp; Art Gallery from 24 November 2026 to 21 January 2027, during museum opening hours. Free with museum admission.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/were-going-on-a-mouse-hunt/2027-01-21/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "death-by-chocolate-a-talk-about-victorian-poisoners-in-sussex",
+      "title": "Death By Chocolate: A Talk about Victorian Poisoners in Sussex",
+      "start": "2027-01-23T13:00:00+00:00",
+      "end": "2027-01-23T15:00:00+00:00",
+      "venue": "Brighton Town Hall",
+      "description": "&lt;p&gt;A talk on Victorian poisoners in Sussex, including Brighton\\'s Chocolate Cream Killer, at Brighton Town Hall.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/death-by-chocolate-a-talk-about-victorian-poisoners-in-sussex/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "2027-01-23",
       "title": "Bottomless Drag Brunch",
       "start": "2027-01-23T14:00:00+00:00",
@@ -1213,14 +2016,47 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "harmonium-with-brighton-festival-chorus",
-      "title": "Harmonium: With Brighton Festival Chorus",
-      "start": "2027-01-23T19:30:00+00:00",
-      "end": "2027-01-23T21:30:00+00:00",
-      "venue": "Brighton Dome &#8211; Concert Hall",
-      "description": "&lt;p&gt;Brighton Philharmonic Orchestra and Brighton Festival Chorus perform John Adams\\' Harmonium, with Beethoven\\'s Piano Concerto no.4.&lt;/p&gt;\\n",
+      "id": "the-emo-festival-comes-to-brighton",
+      "title": "The Emo Festival Comes to Brighton",
+      "start": "2027-01-23T18:00:00+00:00",
+      "end": "2027-01-23T22:00:00+00:00",
+      "venue": "Concorde 2",
+      "description": "&lt;p&gt;A tribute night to emo anthems at Concorde 2, with a live band and DJs.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/harmonium-with-brighton-festival-chorus/",
+      "url": "https://brighton.co.uk/whats-on/events/the-emo-festival-comes-to-brighton/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-01-25",
+      "title": "Crossroads Creatives Company",
+      "start": "2027-01-25T18:30:00+00:00",
+      "end": "2027-01-25T19:30:00+00:00",
+      "venue": "Brighthelm Centre",
+      "description": "&lt;p&gt;Crossroads Creatives Company is a weekly community theatre group from Crossroads Theatre CIC, a Brighton non-profit that aims to tackle loneliness and open up the arts. Sessions run on Monday [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-crossroads-creatives-company.jpg",
+      "url": "https://brighton.co.uk/whats-on/crossroads-creatives-company/2027-01-25/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "emeli-sande-our-version-of-events-15th-anniversary",
+      "title": "Emeli Sandé: Our Version of Events 15th Anniversary",
+      "start": "2027-01-25T19:00:00+00:00",
+      "end": "2027-01-25T19:00:00+00:00",
+      "venue": "Brighton Dome &#8211; Concert Hall",
+      "description": "&lt;p&gt;Emeli Sandé plays her multi-platinum debut album Our Version of Events in full, plus her greatest hits, at Brighton Dome.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/emeli-sande-our-version-of-events-15th-anniversary/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "first-aid-kit-visions-of-the-past-tour",
+      "title": "First Aid Kit: Visions of the Past Tour",
+      "start": "2027-01-27T19:00:00+00:00",
+      "end": "2027-01-27T19:00:00+00:00",
+      "venue": "Brighton Dome &#8211; Concert Hall",
+      "description": "&lt;p&gt;Swedish duo First Aid Kit bring their career-spanning Visions of the Past tour to Brighton Dome.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/first-aid-kit-visions-of-the-past-tour/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1232,6 +2068,17 @@
       "description": "&lt;p&gt;The Party in a Music Quiz Format. 100 Killer Tunes. 1 Epic Quiz SOUNDS FAMILIAR MUSIC QUIZ IN BRIGHTON!! Doors 1830. Quiz starts 1930 sharp. Quiz ends 23.00pm 28th January [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/event-sounds-familiar-music-quiz.jpg",
       "url": "https://brighton.co.uk/whats-on/events/sounds-familiar-music-quiz/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "the-psychedelic-furs-and-the-jesus-and-mary-chain",
+      "title": "The Psychedelic Furs and The Jesus and Mary Chain",
+      "start": "2027-01-28T19:45:00+00:00",
+      "end": "2027-01-28T19:45:00+00:00",
+      "venue": "Brighton Dome &#8211; Concert Hall",
+      "description": "&lt;p&gt;Post-punk and shoegaze greats The Psychedelic Furs and The Jesus and Mary Chain share the bill at Brighton Dome.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/the-psychedelic-furs-and-the-jesus-and-mary-chain/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1301,6 +2148,61 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "2027-01-30",
+      "title": "Candlelight: Disney Journeys",
+      "start": "2027-01-30T19:00:00+00:00",
+      "end": "2027-01-30T20:00:00+00:00",
+      "venue": "Royal Pavilion &#038; Garden",
+      "description": "&lt;p&gt;A candlelit concert of Disney songs from around the world at the Royal Pavilion on Friday 8 and Saturday 30 January 2027 at 7pm. Each concert lasts about 60 minutes; [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-candlelight-disney-journeys.jpg",
+      "url": "https://brighton.co.uk/whats-on/candlelight-disney-journeys/2027-01-30/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-02-01",
+      "title": "Crossroads Creatives Company",
+      "start": "2027-02-01T18:30:00+00:00",
+      "end": "2027-02-01T19:30:00+00:00",
+      "venue": "Brighthelm Centre",
+      "description": "&lt;p&gt;Crossroads Creatives Company is a weekly community theatre group from Crossroads Theatre CIC, a Brighton non-profit that aims to tackle loneliness and open up the arts. Sessions run on Monday [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-crossroads-creatives-company.jpg",
+      "url": "https://brighton.co.uk/whats-on/crossroads-creatives-company/2027-02-01/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "february",
+      "title": "Crossroads Creatives Company",
+      "start": "2027-02-01T18:30:00+00:00",
+      "end": "2027-02-01T19:30:00+00:00",
+      "venue": "Brighthelm Centre",
+      "description": "&lt;p&gt;Crossroads Creatives Company is a weekly community theatre group from Crossroads Theatre CIC, a Brighton non-profit that aims to tackle loneliness and open up the arts. Sessions run on Monday [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-crossroads-creatives-company.jpg",
+      "url": "https://brighton.co.uk/whats-on/february/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-02-02",
+      "title": "Hammer &amp; Tongue Poetry Slam",
+      "start": "2027-02-02T19:00:00+00:00",
+      "end": "2027-02-02T22:30:00+00:00",
+      "venue": "The Walrus",
+      "description": "&lt;p&gt;Brighton\\'s longest running spoken word night, featuring headline performances and our legendary poetry slam Join us for a night of exhilarating spoken word poetry, with headline acts and our iconic [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/hammer-tongue-poetry-slam/2027-02-02/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "gilles-peterson",
+      "title": "Gilles Peterson",
+      "start": "2027-02-05T18:00:00+00:00",
+      "end": "2027-02-05T22:00:00+00:00",
+      "venue": "Quarters",
+      "description": "&lt;p&gt;Gilles Peterson plays a set spanning jazz, soul, broken beat and house at Quarters.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/gilles-peterson/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "sasha",
       "title": "Sasha",
       "start": "2027-02-05T19:00:00+00:00",
@@ -1312,14 +2214,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "february",
-      "title": "Sasha",
-      "start": "2027-02-05T19:00:00+00:00",
-      "end": "2027-02-06T00:00:00+00:00",
-      "venue": "Concorde 2",
-      "description": "&lt;p&gt;DJ Sasha plays Concorde 2 on Madeira Drive.&lt;/p&gt;\\n",
+      "id": "joanne-mcnally-pinotphile",
+      "title": "Joanne McNally: Pinotphile",
+      "start": "2027-02-05T20:00:00+00:00",
+      "end": "2027-02-05T20:00:00+00:00",
+      "venue": "Brighton Dome &#8211; Concert Hall",
+      "description": "&lt;p&gt;After her record-breaking Prosecco Express tour, Joanne McNally returns with Pinotphile, a new stand-up show of situationships, revenge, frenemies and rejection, told in her famously frank style.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/february/",
+      "url": "https://brighton.co.uk/whats-on/events/joanne-mcnally-pinotphile/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1334,6 +2236,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "bonobo-distance-in-static-live",
+      "title": "Bonobo: Distance In Static &#8211; Live",
+      "start": "2027-02-06T19:00:00+00:00",
+      "end": "2027-02-06T19:00:00+00:00",
+      "venue": "Brighton Centre",
+      "description": "&lt;p&gt;Bonobo brings his Distance In Static live show to the Brighton Centre.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/bonobo-distance-in-static-live/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "seedy-sunday-2027",
       "title": "Seedy Sunday 2027",
       "start": "2027-02-07T10:00:00+00:00",
@@ -1342,6 +2255,17 @@
       "description": "&lt;p&gt;Seedy Sunday, Brighton &amp; Hove\\'s community seed swap, returns to the Corn Exchange with seed swapping, stalls and talks for gardeners and growers.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/seedy-sunday-2027.jpg",
       "url": "https://brighton.co.uk/whats-on/events/seedy-sunday-2027/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2027-02-08",
+      "title": "Crossroads Creatives Company",
+      "start": "2027-02-08T18:30:00+00:00",
+      "end": "2027-02-08T19:30:00+00:00",
+      "venue": "Brighthelm Centre",
+      "description": "&lt;p&gt;Crossroads Creatives Company is a weekly community theatre group from Crossroads Theatre CIC, a Brighton non-profit that aims to tackle loneliness and open up the arts. Sessions run on Monday [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/event-crossroads-creatives-company.jpg",
+      "url": "https://brighton.co.uk/whats-on/crossroads-creatives-company/2027-02-08/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1400,6 +2324,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "al-murray-all-you-need-is-guv",
+      "title": "Al Murray: All You Need Is Guv!",
+      "start": "2027-02-18T19:30:00+00:00",
+      "end": "2027-02-18T19:30:00+00:00",
+      "venue": "Brighton Dome &#8211; Concert Hall",
+      "description": "&lt;p&gt;Al Murray\\'s Pub Landlord brings his new stand-up show to Brighton Dome Concert Hall.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/al-murray-all-you-need-is-guv/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "2027-02-20",
       "title": "Bottomless Drag Brunch",
       "start": "2027-02-20T14:00:00+00:00",
@@ -1419,6 +2354,17 @@
       "description": "&lt;p&gt;Rachel Parris brings together favourite musical-comedy songs from the past fifteen years alongside brand-new stand-up. The performance takes place at Brighton Dome and invites audiences to sing along.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/the-rachel-parris-songbook/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "romesh-ranganathan-will-change-your-life",
+      "title": "Romesh Ranganathan Will Change Your Life",
+      "start": "2027-02-21T20:00:00+00:00",
+      "end": "2027-02-21T20:00:00+00:00",
+      "venue": "Brighton Dome &#8211; Concert Hall",
+      "description": "&lt;p&gt;Romesh Ranganathan, of The Misadventures of Romesh Ranganathan, Rob &amp; Romesh Vs and his BBC Radio 2 show, brings his new stand-up tour to Brighton Dome Concert Hall. The Thursday [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/romesh-ranganathan-will-change-your-life/",
       "source": "Brighton.co.uk"
     },
     {
@@ -1445,24 +2391,101 @@
     },
     {
       "id": "march",
-      "title": "HENGE",
-      "start": "2027-03-19T18:30:00+00:00",
-      "end": "2027-03-19T22:00:00+00:00",
-      "venue": "Chalk",
-      "description": "&lt;p&gt;HENGE bring their theatrical “Cosmic Dross” to Chalk as part of an extensive world tour. The award-winning Manchester collective fuse rave energy, progressive rock, electronics and science-fiction storytelling into an [&hellip;]&lt;/p&gt;\\n",
+      "title": "The Biba Look: Photography and Fashion",
+      "start": "2027-03-02T00:00:00+00:00",
+      "end": "2027-03-02T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;The Biba Look shows original photographs from Barbara Hulanicki\\'s archive, many never seen in public, and how Biba reached its customers through catalogues shot by photographers including Helmut Newton and [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/march/",
       "source": "Brighton.co.uk"
     },
     {
+      "id": "april",
+      "title": "Hammer &amp; Tongue Poetry Slam",
+      "start": "2027-04-06T19:00:00+01:00",
+      "end": "2027-04-06T22:30:00+01:00",
+      "venue": "The Walrus",
+      "description": "&lt;p&gt;Brighton\\'s longest running spoken word night, featuring headline performances and our legendary poetry slam Join us for a night of exhilarating spoken word poetry, with headline acts and our iconic [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/april/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "may",
-      "title": "BBC Radio 1&#8217;s Big Weekend 2027",
-      "start": "2027-05-28T00:00:00+01:00",
-      "end": "2027-05-30T23:59:59+01:00",
-      "venue": "Preston Park",
-      "description": "&lt;p&gt;BBC Radio 1\\'s Big Weekend, the UK\\'s biggest free ticketed music festival, comes to Preston Park in May 2027.&lt;/p&gt;\\n",
+      "title": "Eds Comedy Club",
+      "start": "2027-04-27T20:00:00+01:00",
+      "end": "2027-04-27T22:00:00+01:00",
+      "venue": "Presuming Ed&#8217;s Coffee House",
+      "description": "&lt;p&gt;Eds Comedy Club is a free stand-up comedy night held every Tuesday at Presuming Ed\\'s Coffee House on London Road, with a mix of comedians each week. Entry is free; [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/may/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "august",
+      "title": "You&#8217;re Not From Brighton. Fatboy Slim: The Exhibition",
+      "start": "2027-05-01T00:00:00+01:00",
+      "end": "2028-01-16T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;A major Fatboy Slim career exhibition at Brighton Museum &amp; Art Gallery, with his rebuilt studio and personal archive.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
+      "url": "https://brighton.co.uk/whats-on/august/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "july",
+      "title": "You&#8217;re Not From Brighton. Fatboy Slim: The Exhibition",
+      "start": "2027-05-01T00:00:00+01:00",
+      "end": "2028-01-16T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;A major Fatboy Slim career exhibition at Brighton Museum &amp; Art Gallery, with his rebuilt studio and personal archive.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
+      "url": "https://brighton.co.uk/whats-on/july/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "june",
+      "title": "You&#8217;re Not From Brighton. Fatboy Slim: The Exhibition",
+      "start": "2027-05-01T00:00:00+01:00",
+      "end": "2028-01-16T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;A major Fatboy Slim career exhibition at Brighton Museum &amp; Art Gallery, with his rebuilt studio and personal archive.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
+      "url": "https://brighton.co.uk/whats-on/june/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "november",
+      "title": "You&#8217;re Not From Brighton. Fatboy Slim: The Exhibition",
+      "start": "2027-05-01T00:00:00+01:00",
+      "end": "2028-01-16T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;A major Fatboy Slim career exhibition at Brighton Museum &amp; Art Gallery, with his rebuilt studio and personal archive.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
+      "url": "https://brighton.co.uk/whats-on/november/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "october",
+      "title": "You&#8217;re Not From Brighton. Fatboy Slim: The Exhibition",
+      "start": "2027-05-01T00:00:00+01:00",
+      "end": "2028-01-16T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;A major Fatboy Slim career exhibition at Brighton Museum &amp; Art Gallery, with his rebuilt studio and personal archive.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
+      "url": "https://brighton.co.uk/whats-on/october/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "september",
+      "title": "You&#8217;re Not From Brighton. Fatboy Slim: The Exhibition",
+      "start": "2027-05-01T00:00:00+01:00",
+      "end": "2028-01-16T23:59:59+00:00",
+      "venue": "Brighton Museum &#038; Art Gallery",
+      "description": "&lt;p&gt;A major Fatboy Slim career exhibition at Brighton Museum &amp; Art Gallery, with his rebuilt studio and personal archive.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
+      "url": "https://brighton.co.uk/whats-on/september/",
       "source": "Brighton.co.uk"
     }
   ]
