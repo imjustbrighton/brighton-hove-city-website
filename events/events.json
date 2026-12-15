@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:05:35Z",
+  "updated": "2026-12-15T13:59:05Z",
   "source": "https://brighton.co.uk/whats-on/",
   "events": [
     {
@@ -2390,6 +2390,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "an-exploration-of-korean-mythology",
+      "title": "An Exploration of Korean Mythology",
+      "start": "2027-01-13T19:00:00+00:00",
+      "end": "2027-01-13T21:00:00+00:00",
+      "venue": "Brighthelm Centre",
+      "description": "&lt;p&gt;A Seed Talks evening at the Brighthelm Centre meeting the fox, the ghost and the princess of Korean folklore, followed by a Q&amp;A.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/an-exploration-of-korean-mythology/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "its-a-beautiful-noise",
       "title": "It&#8217;s A Beautiful Noise",
       "start": "2027-01-13T19:30:00+00:00",
@@ -2885,6 +2896,17 @@
       "source": "Brighton.co.uk"
     },
     {
+      "id": "writers-block-brighton-x-culture-shift",
+      "title": "Writer&#8217;s Block Brighton x Culture Shift",
+      "start": "2027-01-28T19:00:00+00:00",
+      "end": "2027-01-28T20:30:00+00:00",
+      "venue": "The Skep",
+      "description": "&lt;p&gt;An evening of spoken word and poetry at The Skep in Moulsecoomb, with guest performers and open mic slots.&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/events/writers-block-brighton-x-culture-shift/",
+      "source": "Brighton.co.uk"
+    },
+    {
       "id": "sounds-familiar-music-quiz",
       "title": "Sounds Familiar Music Quiz",
       "start": "2027-01-28T19:30:00+00:00",
@@ -2904,17 +2926,6 @@
       "description": "&lt;p&gt;Post-punk and shoegaze greats The Psychedelic Furs and The Jesus and Mary Chain share the bill at Brighton Dome.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/the-psychedelic-furs-and-the-jesus-and-mary-chain/",
-      "source": "Brighton.co.uk"
-    },
-    {
-      "id": "jack-whitehall-bad-influence-thursday",
-      "title": "Jack Whitehall: Bad Influence – Thursday",
-      "start": "2027-01-28T20:00:00+00:00",
-      "end": "2027-01-28T20:00:00+00:00",
-      "venue": "Brighton Centre",
-      "description": "&lt;p&gt;Jack Whitehall returns to arena comedy with Bad Influence, a new show packed with unfiltered observations, awkward confessions and mischievous stories. This is one of two separate Brighton Centre performances.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
-      "url": "https://brighton.co.uk/whats-on/events/jack-whitehall-bad-influence-thursday/",
       "source": "Brighton.co.uk"
     },
     {
@@ -3292,14 +3303,14 @@
       "source": "Brighton.co.uk"
     },
     {
-      "id": "seedy-sunday-2027",
+      "id": "seedy-sunday",
       "title": "Seedy Sunday 2027",
       "start": "2027-02-07T10:00:00+00:00",
       "end": "2027-02-07T15:00:00+00:00",
       "venue": "Brighton Dome &#8211; Corn Exchange",
       "description": "&lt;p&gt;Seedy Sunday, Brighton &amp; Hove\\'s community seed swap, returns to the Corn Exchange with seed swapping, stalls and talks for gardeners and growers.&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/seedy-sunday-2027.jpg",
-      "url": "https://brighton.co.uk/whats-on/events/seedy-sunday-2027/",
+      "url": "https://brighton.co.uk/whats-on/events/seedy-sunday/",
       "source": "Brighton.co.uk"
     },
     {
@@ -3465,6 +3476,28 @@
       "description": "&lt;p&gt;Where are all the Lesbians? brings together objects from Brighton &amp; Hove Museums\\' collections that tell lesbian histories often missing from displays, alongside artists\\' responses. It was created by researcher [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/where-are-all-the-lesbians/2027-02-13/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "1",
+      "title": "Behind the Scenes at the Booth Museum",
+      "start": "2027-02-13T11:00:00+00:00",
+      "end": "2027-02-13T11:00:00+00:00",
+      "venue": "Booth Museum of Natural History",
+      "description": "&lt;p&gt;Celebrate the reopening of the Booth Museum of Natural History on Dyke Road with a guided behind-the-scenes tour. Expert guides tell the story of Edward Booth, his famous bird dioramas [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/behind-the-scenes-at-the-booth-museum/2027-02-13/1/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2",
+      "title": "Behind the Scenes at the Booth Museum",
+      "start": "2027-02-13T14:00:00+00:00",
+      "end": "2027-02-13T14:00:00+00:00",
+      "venue": "Booth Museum of Natural History",
+      "description": "&lt;p&gt;Celebrate the reopening of the Booth Museum of Natural History on Dyke Road with a guided behind-the-scenes tour. Expert guides tell the story of Edward Booth, his famous bird dioramas [&hellip;]&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
+      "url": "https://brighton.co.uk/whats-on/behind-the-scenes-at-the-booth-museum/2027-02-13/2/",
       "source": "Brighton.co.uk"
     },
     {
@@ -3991,7 +4024,7 @@
       "end": "2028-01-16T23:59:59+00:00",
       "venue": "Brighton Museum &#038; Art Gallery",
       "description": "&lt;p&gt;A major Fatboy Slim career exhibition at Brighton Museum &amp; Art Gallery, with his rebuilt studio and personal archive.&lt;/p&gt;\\n",
-      "image": "https://brighton.co.uk/wp-content/uploads/brighton-logo-scaled.png",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/june/",
       "source": "Brighton.co.uk"
     },
