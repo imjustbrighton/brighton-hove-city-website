@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:24:19Z",
+  "updated": "2026-12-18T12:50:43Z",
   "source": "https://brighton.co.uk/whats-on/",
   "events": [
     {
@@ -1115,10 +1115,10 @@
     },
     {
       "id": "burning-the-clocks",
-      "title": "Burning the Clocks &#8211; Cancelled",
+      "title": "Burning the Clocks",
       "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-21T00:00:00+00:00",
-      "venue": "Burning the Clocks – Cancelled",
+      "end": "2026-12-21T23:59:59+00:00",
+      "venue": "Various locations across Brighton &#038; Hove",
       "description": "&lt;p&gt;*Burning the Clocks is cancelled for 2026 because rising costs and insufficient funding mean organiser Same Sky cannot stage the full event. There will be no lantern parade, beach bonfire [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-placeholder-2.webp",
       "url": "https://brighton.co.uk/whats-on/events/burning-the-clocks/",
@@ -1133,6 +1133,17 @@
       "description": "&lt;p&gt;The Santa Express runs on Volk\\'s Electric Railway from Aquarium Station on Madeira Drive from Monday 21 to Wednesday 23 December. For children aged 2 to 10; booking required. This [&hellip;]&lt;/p&gt;\\n",
       "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
       "url": "https://brighton.co.uk/whats-on/santa-express/2026-12-21/",
+      "source": "Brighton.co.uk"
+    },
+    {
+      "id": "2026-12-21",
+      "title": "Father Christmas at Preston Manor",
+      "start": "2026-12-21T10:00:00+00:00",
+      "end": "2026-12-21T17:00:00+00:00",
+      "venue": "Preston Manor",
+      "description": "&lt;p&gt;Meet a traditional Father Christmas at Preston Manor from Saturday 19 to Thursday 24 December, 10am to 5pm (until 2.30pm on Christmas Eve). This event is now sold out&lt;/p&gt;\\n",
+      "image": "https://brighton.co.uk/wp-content/uploads/whats-on-christmas.jpg",
+      "url": "https://brighton.co.uk/whats-on/father-christmas-at-preston-manor/2026-12-21/",
       "source": "Brighton.co.uk"
     },
     {
